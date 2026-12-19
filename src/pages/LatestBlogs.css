@@ -1,0 +1,617 @@
+/* =========================================
+   NATIONAL TRAVELS BLOG SECTION
+========================================= */
+
+.nt-blog-section {
+    --nt-navy: #10264d;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 10px 0;
+
+    background: linear-gradient(
+        135deg,
+        #e7effb 0%,
+        #ffffff 50%,
+        #fff3dc 100%
+    );
+}
+
+.nt-blog-section,
+.nt-blog-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.nt-blog-heading {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.nt-blog-subtitle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 9px 18px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+    border-left: 4px solid #ffc107;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nt-blog-subtitle i {
+    color: #ffc107;
+    font-size: 16px;
+}
+
+.nt-blog-heading h2 {
+    margin: 0 0 15px;
+    color: #10264d;
+    font-size: clamp(26px, 3.5vw, 40px);
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.nt-blog-heading h2 span {
+    color: #c74a10;
+}
+
+.nt-blog-heading-line {
+    width: 120px;
+    height: 5px;
+    margin: 0 auto 18px;
+
+    background: linear-gradient(
+        90deg,
+        #10264d 45%,
+        #f26522 45%,
+        #f26522 80%,
+        #ffc107 80%
+    );
+
+    border-radius: 20px;
+}
+
+.nt-blog-heading p {
+    margin: 0;
+    color: #34465e;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   EQUAL HEIGHT GRID
+========================================= */
+
+.nt-blog-section .row > [class*="col-"] {
+    display: flex;
+    min-width: 0;
+}
+
+/* =========================================
+   BLOG CARD
+========================================= */
+
+.nt-blog-card {
+    --blog-primary: #10264d;
+    --blog-secondary: #204a87;
+    --blog-light: #e7effb;
+    --blog-border: #b6cbed;
+    --blog-button-text: #ffffff;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+
+    background: #ffffff;
+
+    border: 1px solid var(--blog-border);
+    border-radius: 14px;
+
+    box-shadow: 0 6px 22px rgba(16, 38, 77, 0.10);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* =========================================
+   NAVY BLUE THEME
+========================================= */
+
+.nt-blog-theme-1 {
+    --blog-primary: #10264d;
+    --blog-secondary: #204a87;
+    --blog-light: #e7effb;
+    --blog-border: #b6cbed;
+    --blog-button-text: #ffffff;
+}
+
+/* =========================================
+   ORANGE THEME
+========================================= */
+
+.nt-blog-theme-2 {
+    --blog-primary: #a93e0c;
+    --blog-secondary: #b9430b;
+    --blog-light: #fff0e4;
+    --blog-border: #f4bd96;
+    --blog-button-text: #ffffff;
+}
+
+/* =========================================
+   GOLDEN YELLOW THEME
+========================================= */
+
+.nt-blog-theme-3 {
+    --blog-primary: #10264d;
+    --blog-secondary: #ffc107;
+    --blog-light: #fff4d0;
+    --blog-border: #e9cc73;
+    --blog-button-text: #10264d;
+}
+
+/* =========================================
+   BLOG IMAGE
+========================================= */
+
+.nt-blog-image {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    aspect-ratio: 350 / 230;
+
+    background: #e7effb;
+}
+
+.nt-blog-image a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.nt-blog-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+/* =========================================
+   CATEGORY LABEL
+========================================= */
+
+.nt-blog-category {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+
+    max-width: calc(100% - 70px);
+    padding: 7px 12px;
+
+    background: var(--blog-secondary);
+    color: var(--blog-button-text);
+
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.5;
+
+    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.18);
+}
+
+/* =========================================
+   BLOG NUMBER
+========================================= */
+
+.nt-blog-number {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    background: #10264d;
+    color: #ffffff;
+
+    border: 2px solid #ffc107;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* =========================================
+   BLOG CONTENT
+========================================= */
+
+.nt-blog-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    min-width: 0;
+    padding: 20px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        var(--blog-light)
+    );
+}
+
+/* =========================================
+   PICKUP AND DESTINATION
+========================================= */
+
+.nt-blog-route {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--blog-border);
+    border-radius: 7px;
+}
+
+.nt-blog-route span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #10264d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.nt-blog-route span i {
+    color: #c74a10;
+    font-size: 13px;
+}
+
+.nt-blog-route-arrow {
+    color: #204a87;
+    font-size: 12px;
+}
+
+/* =========================================
+   BLOG TITLE
+========================================= */
+
+.nt-blog-content h3 {
+    min-height: 60px;
+    margin: 0 0 10px;
+
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.nt-blog-content h3 a {
+    color: var(--blog-primary);
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.nt-blog-content h3 a:hover {
+    color: #c74a10;
+}
+
+.nt-blog-title-line {
+    width: 55px;
+    height: 4px;
+    margin-bottom: 14px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border-radius: 10px;
+
+    transition: width 0.35s ease;
+}
+
+/* =========================================
+   BLOG DESCRIPTION
+========================================= */
+
+.nt-blog-content > p {
+    margin: 0 0 20px;
+
+    color: #34465e;
+
+    font-size: 14px;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   READ MORE BUTTON
+========================================= */
+
+.nt-blog-bottom {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px dashed var(--blog-border);
+}
+
+.nt-blog-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    width: 100%;
+    padding: 12px 17px;
+
+    background: var(--blog-secondary);
+    color: var(--blog-button-text) !important;
+
+    border: 1px solid var(--blog-secondary);
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 750;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.nt-blog-button i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.nt-blog-button:hover {
+    background: #10264d;
+    color: #ffffff !important;
+    border-color: #10264d;
+}
+
+.nt-blog-button:hover i {
+    transform: translateX(4px);
+}
+
+/* =========================================
+   LOGO COLOUR BOTTOM STRIP
+========================================= */
+
+.nt-blog-color-strip {
+    display: flex;
+    flex-shrink: 0;
+
+    width: 100%;
+    height: 5px;
+}
+
+.nt-blog-color-strip span:nth-child(1) {
+    width: 50%;
+    background: #10264d;
+}
+
+.nt-blog-color-strip span:nth-child(2) {
+    width: 32%;
+    background: #f26522;
+}
+
+.nt-blog-color-strip span:nth-child(3) {
+    width: 18%;
+    background: #ffc107;
+}
+
+/* =========================================
+   HOVER ANIMATIONS
+========================================= */
+
+@media (hover: hover) {
+
+    .nt-blog-card:hover {
+        transform: translateY(-6px);
+
+        border-color: var(--blog-secondary);
+
+        box-shadow:
+            0 12px 30px rgba(16, 38, 77, 0.18);
+    }
+
+    .nt-blog-card:hover .nt-blog-image img {
+        transform: scale(1.07);
+    }
+
+    .nt-blog-card:hover .nt-blog-title-line {
+        width: 100px;
+    }
+}
+
+.nt-blog-card a:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .nt-blog-section {
+        padding: 45px 0;
+    }
+
+    .nt-blog-content {
+        padding: 13px;
+    }
+
+    .nt-blog-content h3 {
+        min-height: 72px;
+        font-size: 18px;
+    }
+
+    .nt-blog-content > p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .nt-blog-category {
+        top: 8px;
+        left: 8px;
+
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
+    .nt-blog-number {
+        top: 8px;
+        right: 8px;
+
+        width: 30px;
+        height: 30px;
+        font-size: 11px;
+    }
+
+    .nt-blog-route {
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .nt-blog-route span {
+        font-size: 10px;
+    }
+
+    .nt-blog-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .nt-blog-section {
+        padding: 35px 0;
+    }
+
+    .nt-blog-heading {
+        margin-bottom: 25px;
+    }
+
+    .nt-blog-subtitle {
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .nt-blog-heading h2 {
+        font-size: 27px;
+    }
+
+    .nt-blog-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .nt-blog-card {
+        border-radius: 11px;
+    }
+
+    .nt-blog-image {
+        aspect-ratio: 350 / 220;
+    }
+
+    .nt-blog-content {
+        padding: 17px;
+    }
+
+    .nt-blog-content h3 {
+        min-height: auto;
+        font-size: 21px;
+    }
+
+    .nt-blog-content > p {
+        font-size: 13px;
+    }
+
+    .nt-blog-button {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-blog-section *,
+    .nt-blog-section *::before,
+    .nt-blog-section *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .nt-blog-card:hover,
+    .nt-blog-card:hover .nt-blog-image img {
+        transform: none;
+    }
+}

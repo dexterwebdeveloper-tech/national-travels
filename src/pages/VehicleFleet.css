@@ -1,0 +1,1101 @@
+/* =========================================
+   NATIONAL TRAVELS - VEHICLE FLEET SLIDER
+========================================= */
+
+.nt-fleet-section {
+    --nt-navy: #10264d;
+    --nt-dark: #09182f;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 5px 0;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(32, 74, 135, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(255, 193, 7, 0.16),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #e8effa,
+            #ffffff 50%,
+            #fff4df
+        );
+}
+
+.nt-fleet-section,
+.nt-fleet-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.nt-fleet-heading {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    padding: 0 15px;
+
+    text-align: center;
+}
+
+.nt-fleet-subtitle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 10px 20px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border-left: 4px solid #ffc107;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.15);
+}
+
+.nt-fleet-subtitle i {
+    color: #ffc107;
+    font-size: 18px;
+}
+
+.nt-fleet-heading h2 {
+    margin: 0 0 15px;
+
+    color: #10264d;
+
+    font-size: clamp(28px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.nt-fleet-heading h2 span {
+    color: #c74a10;
+}
+
+.nt-fleet-heading-line {
+    width: 125px;
+    height: 5px;
+
+    margin: 0 auto 20px;
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 45%,
+        #f26522 45%,
+        #f26522 80%,
+        #ffc107 80%,
+        #ffc107 100%
+    );
+
+    border-radius: 20px;
+}
+
+.nt-fleet-heading p {
+    max-width: 800px;
+    margin: 0 auto;
+
+    color: #34465e;
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   SLIDER WRAPPER
+========================================= */
+
+.nt-fleet-slider-wrapper {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.nt-fleet-swiper {
+    width: 100%;
+
+    padding: 15px 7px 65px !important;
+}
+
+.nt-fleet-swiper .swiper-wrapper {
+    align-items: stretch;
+}
+
+.nt-fleet-swiper .swiper-slide {
+    display: flex;
+
+    height: auto;
+    min-width: 0;
+}
+
+/* =========================================
+   VEHICLE CARD
+========================================= */
+
+.nt-fleet-card {
+    --fleet-primary: #10264d;
+    --fleet-secondary: #204a87;
+    --fleet-bg: #edf4ff;
+    --fleet-border: #b6cbed;
+    --fleet-icon-bg: #10264d;
+    --fleet-icon-color: #ffc107;
+    --fleet-badge-color: #ffffff;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+
+    background: #ffffff;
+
+    border: 1px solid var(--fleet-border);
+    border-radius: 16px;
+
+    box-shadow: 0 6px 22px rgba(16, 38, 77, 0.10);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* =========================================
+   THEME 01 - NAVY BLUE
+========================================= */
+
+.nt-fleet-theme-1 {
+    --fleet-primary: #10264d;
+    --fleet-secondary: #204a87;
+    --fleet-bg: #e3edfc;
+    --fleet-border: #b6cbed;
+    --fleet-icon-bg: #10264d;
+    --fleet-icon-color: #ffc107;
+    --fleet-badge-color: #ffffff;
+}
+
+/* =========================================
+   THEME 02 - RICH ORANGE
+========================================= */
+
+.nt-fleet-theme-2 {
+    --fleet-primary: #a93e0c;
+    --fleet-secondary: #b9430b;
+    --fleet-bg: #ffeadb;
+    --fleet-border: #f4bd96;
+    --fleet-icon-bg: #b9430b;
+    --fleet-icon-color: #ffffff;
+    --fleet-badge-color: #ffffff;
+}
+
+/* =========================================
+   THEME 03 - GOLDEN YELLOW
+========================================= */
+
+.nt-fleet-theme-3 {
+    --fleet-primary: #10264d;
+    --fleet-secondary: #ffc107;
+    --fleet-bg: #fff1c5;
+    --fleet-border: #e9cc73;
+    --fleet-icon-bg: #ffc107;
+    --fleet-icon-color: #10264d;
+    --fleet-badge-color: #10264d;
+}
+
+/* =========================================
+   THEME 04 - ROYAL BLUE
+========================================= */
+
+.nt-fleet-theme-4 {
+    --fleet-primary: #204a87;
+    --fleet-secondary: #204a87;
+    --fleet-bg: #dce8fa;
+    --fleet-border: #a8c1e5;
+    --fleet-icon-bg: #204a87;
+    --fleet-icon-color: #ffffff;
+    --fleet-badge-color: #ffffff;
+}
+
+/* =========================================
+   VEHICLE IMAGE SECTION
+========================================= */
+
+.nt-fleet-image {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 48px 12px 18px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid var(--fleet-border);
+}
+
+.nt-fleet-image figure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    aspect-ratio: 380 / 255;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+}
+
+.nt-fleet-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+/* =========================================
+   VEHICLE CATEGORY
+========================================= */
+
+.nt-fleet-type {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+
+    max-width: calc(100% - 75px);
+
+    padding: 7px 13px;
+
+    background: var(--fleet-secondary);
+    color: var(--fleet-badge-color);
+
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.5;
+    letter-spacing: 0.4px;
+
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+
+    box-shadow: 0 3px 10px rgba(16, 38, 77, 0.13);
+}
+
+/* =========================================
+   VEHICLE NUMBER
+========================================= */
+
+.nt-fleet-number {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    background: #10264d;
+    color: #ffffff;
+
+    border: 2px solid #ffc107;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* =========================================
+   VEHICLE CONTENT
+========================================= */
+
+.nt-fleet-body {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 1;
+    min-width: 0;
+
+    padding: 38px 20px 22px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        var(--fleet-bg)
+    );
+}
+
+/* =========================================
+   FLOATING CAR ICON
+========================================= */
+
+.nt-fleet-car-icon {
+    position: absolute;
+    top: -27px;
+    left: 20px;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    background: var(--fleet-icon-bg);
+    color: var(--fleet-icon-color);
+
+    border: 3px solid #ffffff;
+    border-radius: 12px 12px 12px 3px;
+
+    font-size: 23px;
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.18);
+
+    transition: transform 0.35s ease;
+}
+
+/* =========================================
+   VEHICLE NAME
+========================================= */
+
+.nt-fleet-body h3 {
+    width: 100%;
+    min-height: 58px;
+
+    margin: 0 0 10px;
+
+    color: var(--fleet-primary);
+
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.nt-fleet-title-line {
+    width: 60px;
+    height: 4px;
+
+    margin-bottom: 14px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.35s ease;
+}
+
+.nt-fleet-body > p {
+    width: 100%;
+    margin: 0 0 20px;
+
+    color: #34465e;
+
+    font-size: 14px;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   VEHICLE FEATURES
+========================================= */
+
+.nt-fleet-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+
+    width: 100%;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px dashed var(--fleet-border);
+}
+
+.nt-fleet-feature {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    min-width: 0;
+    padding: 10px 7px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    border: 1px solid var(--fleet-border);
+    border-radius: 8px;
+}
+
+.nt-fleet-feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+
+    background: var(--fleet-icon-bg);
+    color: var(--fleet-icon-color);
+
+    border-radius: 7px;
+
+    font-size: 14px;
+}
+
+.nt-fleet-feature-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-fleet-feature-text small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #52647c;
+
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.nt-fleet-feature-text strong {
+    display: block;
+
+    color: #10264d;
+
+    font-size: 12px;
+    font-weight: 750;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   LOGO COLOUR BOTTOM STRIP
+========================================= */
+
+.nt-fleet-bottom-strip {
+    display: flex;
+
+    width: 100%;
+    height: 5px;
+
+    margin-top: auto;
+}
+
+.nt-fleet-bottom-strip span:nth-child(1) {
+    width: 50%;
+    background: #10264d;
+}
+
+.nt-fleet-bottom-strip span:nth-child(2) {
+    width: 32%;
+    background: #f26522;
+}
+
+.nt-fleet-bottom-strip span:nth-child(3) {
+    width: 18%;
+    background: #ffc107;
+}
+
+/* =========================================
+   CARD HOVER EFFECTS
+========================================= */
+
+@media (hover: hover) {
+
+    .nt-fleet-card:hover {
+        transform: translateY(-5px);
+
+        border-color: var(--fleet-secondary);
+
+        box-shadow: 0 12px 30px rgba(16, 38, 77, 0.18);
+    }
+
+    .nt-fleet-card:hover .nt-fleet-image img {
+        transform: scale(1.07);
+    }
+
+    .nt-fleet-card:hover .nt-fleet-car-icon {
+        transform: translateY(-3px) rotate(-5deg);
+    }
+
+    .nt-fleet-card:hover .nt-fleet-title-line {
+        width: 105px;
+    }
+}
+
+/* =========================================
+   SWIPER NAVIGATION BUTTONS
+========================================= */
+
+.nt-fleet-swiper .swiper-button-prev,
+.nt-fleet-swiper .swiper-button-next {
+    top: auto;
+    bottom: 4px;
+
+    width: 44px;
+    height: 44px;
+
+    margin-top: 0;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff !important;
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    box-shadow: 0 4px 15px rgba(16, 38, 77, 0.20);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.nt-fleet-swiper .swiper-button-prev {
+    left: 8px;
+}
+
+.nt-fleet-swiper .swiper-button-next {
+    right: 8px;
+}
+
+.nt-fleet-swiper .swiper-button-prev::after,
+.nt-fleet-swiper .swiper-button-next::after {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.nt-fleet-swiper .swiper-button-prev svg,
+.nt-fleet-swiper .swiper-button-next svg {
+    width: 17px;
+    height: 17px;
+}
+
+.nt-fleet-swiper .swiper-button-prev:hover,
+.nt-fleet-swiper .swiper-button-next:hover {
+    background: #ffc107;
+
+    color: #10264d !important;
+
+    transform: scale(1.06);
+}
+
+.nt-fleet-swiper .swiper-button-disabled {
+    opacity: 0.4;
+}
+
+/* =========================================
+   SWIPER PAGINATION
+========================================= */
+
+.nt-fleet-swiper .swiper-pagination {
+    bottom: 17px !important;
+}
+
+.nt-fleet-swiper .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+
+    background: #204a87;
+
+    border-radius: 20px;
+
+    opacity: 0.35;
+
+    transition:
+        background 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.nt-fleet-swiper .swiper-pagination-bullet-active {
+    background: #f26522;
+
+    opacity: 1;
+}
+
+/* =========================================
+   AUTOPLAY CONTROL
+========================================= */
+
+.nt-fleet-slider-controls {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 10px;
+}
+
+.nt-fleet-autoplay {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 8px 15px;
+
+    background: #ffffff;
+    color: #10264d;
+
+    border: 1px solid #c9d8ed;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.nt-fleet-autoplay:hover {
+    background: #10264d;
+    color: #ffffff;
+}
+
+/* =========================================
+   FLEET FOOTER
+========================================= */
+
+.nt-fleet-footer {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    margin-top: 30px;
+    padding: 25px;
+
+    background: linear-gradient(
+        120deg,
+        #09182f,
+        #10264d 45%,
+        #204a87
+    );
+
+    border-left: 6px solid #f26522;
+    border-bottom: 4px solid #ffc107;
+    border-radius: 13px;
+
+    box-shadow: 0 8px 25px rgba(16, 38, 77, 0.15);
+}
+
+.nt-fleet-footer-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+    flex: 0 0 65px;
+
+    background: #ffc107;
+    color: #10264d;
+
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+
+    font-size: 28px;
+}
+
+.nt-fleet-footer-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-fleet-footer-content h4 {
+    margin: 0 0 7px;
+
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.nt-fleet-footer-content p {
+    margin: 0;
+
+    color: #dce8fa;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   VIEW ALL FLEETS BUTTON
+========================================= */
+
+.nt-fleet-view-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    padding: 14px 22px;
+
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d !important;
+
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    text-align: center;
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.nt-fleet-view-btn:hover {
+    background: #ffffff;
+
+    color: #10264d !important;
+
+    transform: translateY(-2px);
+}
+
+.nt-fleet-section button:focus-visible,
+.nt-fleet-section a:focus-visible,
+.nt-fleet-section .swiper-button-prev:focus-visible,
+.nt-fleet-section .swiper-button-next:focus-visible,
+.nt-fleet-section .swiper-pagination-bullet:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .nt-fleet-section {
+        padding: 45px 0;
+    }
+
+    .nt-fleet-heading {
+        margin-bottom: 25px;
+    }
+
+    .nt-fleet-body {
+        padding: 35px 17px 20px;
+    }
+
+    .nt-fleet-body h3 {
+        font-size: 20px;
+        min-height: 56px;
+    }
+
+    .nt-fleet-car-icon {
+        left: 17px;
+    }
+
+    .nt-fleet-footer {
+        flex-wrap: wrap;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nt-fleet-footer-content h4 {
+        font-size: 19px;
+    }
+
+    .nt-fleet-view-btn {
+        margin-left: 80px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .nt-fleet-section {
+        padding: 35px 0;
+    }
+
+    .nt-fleet-heading {
+        margin-bottom: 20px;
+        padding: 0 5px;
+    }
+
+    .nt-fleet-subtitle {
+        padding: 8px 13px;
+
+        font-size: 10px;
+        letter-spacing: 0.8px;
+    }
+
+    .nt-fleet-heading h2 {
+        font-size: 28px;
+        line-height: 1.4;
+    }
+
+    .nt-fleet-heading p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .nt-fleet-heading-line {
+        width: 95px;
+        height: 4px;
+        margin-bottom: 15px;
+    }
+
+    .nt-fleet-swiper {
+        padding: 10px 5px 60px !important;
+    }
+
+    .nt-fleet-card {
+        border-radius: 12px;
+    }
+
+    .nt-fleet-image {
+        padding: 45px 10px 15px;
+    }
+
+    .nt-fleet-type {
+        top: 11px;
+        left: 11px;
+
+        padding: 6px 10px;
+
+        font-size: 10px;
+    }
+
+    .nt-fleet-number {
+        width: 32px;
+        height: 32px;
+
+        font-size: 12px;
+    }
+
+    .nt-fleet-body {
+        padding: 34px 16px 20px;
+    }
+
+    .nt-fleet-car-icon {
+        top: -25px;
+        left: 16px;
+
+        width: 50px;
+        height: 50px;
+
+        font-size: 20px;
+    }
+
+    .nt-fleet-body h3 {
+        min-height: auto;
+
+        font-size: 19px;
+    }
+
+    .nt-fleet-body > p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .nt-fleet-feature {
+        padding: 9px 7px;
+        gap: 7px;
+    }
+
+    .nt-fleet-feature-icon {
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
+
+        font-size: 13px;
+    }
+
+    .nt-fleet-feature-text strong {
+        font-size: 11px;
+    }
+
+    .nt-fleet-swiper .swiper-button-prev,
+    .nt-fleet-swiper .swiper-button-next {
+        width: 40px;
+        height: 40px;
+    }
+
+    .nt-fleet-swiper .swiper-button-prev::after,
+    .nt-fleet-swiper .swiper-button-next::after {
+        font-size: 15px;
+    }
+
+    .nt-fleet-swiper .swiper-pagination {
+        bottom: 16px !important;
+    }
+
+    .nt-fleet-footer {
+        margin-top: 25px;
+        padding: 18px 14px;
+        gap: 12px;
+
+        border-radius: 10px;
+    }
+
+    .nt-fleet-footer-icon {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+
+        font-size: 20px;
+        border-radius: 9px;
+    }
+
+    .nt-fleet-footer-content h4 {
+        font-size: 16px;
+    }
+
+    .nt-fleet-footer-content p {
+        font-size: 12px;
+    }
+
+    .nt-fleet-view-btn {
+        width: 100%;
+        margin: 5px 0 0;
+        padding: 12px;
+
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .nt-fleet-heading h2 {
+        font-size: 24px;
+    }
+
+    .nt-fleet-body {
+        padding: 32px 12px 17px;
+    }
+
+    .nt-fleet-body h3 {
+        font-size: 18px;
+    }
+
+    .nt-fleet-features {
+        gap: 6px;
+    }
+
+    .nt-fleet-feature {
+        padding: 8px 5px;
+        gap: 5px;
+    }
+
+    .nt-fleet-feature-icon {
+        width: 25px;
+        height: 25px;
+        flex-basis: 25px;
+
+        font-size: 11px;
+    }
+
+    .nt-fleet-feature-text strong {
+        font-size: 10px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-fleet-section *,
+    .nt-fleet-section *::before,
+    .nt-fleet-section *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+    .nt-fleet-card:hover,
+    .nt-fleet-card:hover .nt-fleet-image img,
+    .nt-fleet-card:hover .nt-fleet-car-icon,
+    .nt-fleet-view-btn:hover {
+        transform: none;
+    }
+}

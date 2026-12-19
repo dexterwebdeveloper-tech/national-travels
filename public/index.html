@@ -1,43 +1,304 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<head>
+  <meta charset="utf-8" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+  <!-- Favicon -->
+  <link rel="icon" href="/images/logo.jpg" />
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+  <!-- National Travels Theme Color -->
+  <meta name="theme-color" content="#10264D" />
+
+  <!-- SEO Meta Description -->
+  <meta
+    name="description"
+    content="Book Pune to Goa cabs, Goa to Pune taxis, Konkan tour packages, airport transfers and outstation cab services with National Travels. Call +91 8177916099."
+  />
+
+  <!-- SEO Keywords -->
+  <meta
+    name="keywords"
+    content="National Travels, National Tours and Travels, Goa to Pune Cabs, Pune to Goa Cab, Goa to Pune Taxi Service, Pune to Goa Cab Service, Pune to Konkan Cab Service, Pune to Goa Cab Package, Goa to Pune One Way Cab, Cab Service in Pune, Taxi Service in Pune, Pune Outstation Cab Service, Pune Airport Cab, Pune to Mumbai Airport Cab, Pune to Shirdi Cab Service, Pune to Mahabaleshwar Cab, Pune to Jyotirlinga Tour Package, Innova Crysta on Rent in Pune, Innova Hycross on Rent in Pune, Ertiga on Rent in Pune, Kia Carens on Rent in Pune, Car Rental in Pune with Driver, Cab Service in Pimpri Chinchwad, Pan India Cab Service, Corporate Cab Service in Pune"
+  />
+
+  <meta name="author" content="National Travels" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Canonical -->
+  <link
+    rel="canonical"
+    href="https://www.nationaltoursandtravels.com/"
+  />
+
+  <!-- AI Discovery -->
+  <link
+    rel="alternate"
+    type="text/plain"
+    href="https://www.nationaltoursandtravels.com/llms.txt"
+    title="National Travels AI Information"
+  />
+
+  <link
+    rel="alternate"
+    type="text/markdown"
+    href="https://www.nationaltoursandtravels.com/index.md"
+    title="National Travels Markdown Homepage"
+  />
+
+  <!-- Open Graph -->
+  <meta
+    property="og:title"
+    content="Pune to Goa Cab | Goa to Pune Cabs | National Travels"
+  />
+
+  <meta
+    property="og:description"
+    content="Travel comfortably with National Travels. Book Pune to Goa cabs, Goa to Pune taxis, Konkan tours, airport transfers, one-way cabs, round trips and premium car rentals. Call +91 8177916099."
+  />
+
+  <meta
+    property="og:image"
+    content="https://www.nationaltoursandtravels.com/images/og-img.jpeg"
+  />
+
+  <meta
+    property="og:image:alt"
+    content="National Travels - Pune to Goa and Goa to Pune Cab Service"
+  />
+
+  <meta
+    property="og:url"
+    content="https://www.nationaltoursandtravels.com/"
+  />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="National Travels" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta
+    name="twitter:title"
+    content="Pune to Goa Cab | Goa to Pune Cabs | National Travels"
+  />
+
+  <meta
+    name="twitter:description"
+    content="Book comfortable Pune to Goa cabs, Goa to Pune taxis, Konkan tour packages and outstation cab services with National Travels. Call +91 8177916099."
+  />
+
+  <meta
+    name="twitter:image"
+    content="https://www.nationaltoursandtravels.com/images/og-img.jpeg"
+  />
+
+  <meta
+    name="twitter:image:alt"
+    content="National Travels Premium Cab and Outstation Travel Services"
+  />
+
+  <title>Pune to Goa Cab | Goa to Pune Cabs | National Travels</title>
+
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+  />
+
+  <!-- Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://www.nationaltoursandtravels.com/#business",
+        "name": "National Travels",
+        "alternateName": "National Tours and Travels",
+        "url": "https://www.nationaltoursandtravels.com/",
+        "description": "National Travels offers Pune to Goa cabs, Goa to Pune taxis, Konkan tours, airport transfers, outstation travel and chauffeur-driven car rentals.",
+        "telephone": "+918177916099",
+        "email": "booking@nationaltoursandtravels.com",
+        "logo": "https://www.nationaltoursandtravels.com/images/logo.jpg",
+        "image": "https://www.nationaltoursandtravels.com/images/og-img.jpeg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Sr. No. 68/1/1, Sai Vishnu Park, Sapt Sange Colony Road, Tapkir Nagar, Kalewadi, Pimpri-Chinchwad",
+          "addressLocality": "Pune",
+          "addressRegion": "Maharashtra",
+          "postalCode": "411017",
+          "addressCountry": "IN"
+        },
+        "knowsAbout": [
+          "Goa to Pune Cabs",
+          "Pune to Goa Cab Service",
+          "Goa to Pune Taxi Service",
+          "Pune to Goa Cab Package",
+          "Pune to Konkan Cab Service",
+          "Pune Outstation Cab Service",
+          "Pune Airport Cab Service",
+          "One Way Cab Service",
+          "Round Trip Cab Service",
+          "Corporate Cab Service",
+          "Pan India Cab Service",
+          "Innova Crysta Rental",
+          "Innova Hycross Rental",
+          "Maruti Ertiga Rental",
+          "Toyota Rumion Rental",
+          "Kia Carens Rental",
+          "Swift Dzire Rental",
+          "Mini Bus Rental",
+          "Family Tour Packages",
+          "Religious Tour Packages",
+          "Chauffeur Driven Car Rental"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+918177916099",
+          "email": "booking@nationaltoursandtravels.com",
+          "contactType": "customer service",
+          "availableLanguage": [
+            "English",
+            "Hindi",
+            "Marathi"
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.nationaltoursandtravels.com/#website",
+        "url": "https://www.nationaltoursandtravels.com/",
+        "name": "National Travels",
+        "alternateName": "National Tours and Travels",
+        "publisher": {
+          "@id": "https://www.nationaltoursandtravels.com/#business"
+        },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.nationaltoursandtravels.com/#webpage",
+        "url": "https://www.nationaltoursandtravels.com/",
+        "name": "Pune to Goa Cab | Goa to Pune Cabs | National Travels",
+        "description": "Book Pune to Goa cabs, Goa to Pune taxis, Konkan tour packages and outstation cab services with National Travels.",
+        "isPartOf": {
+          "@id": "https://www.nationaltoursandtravels.com/#website"
+        },
+        "about": {
+          "@id": "https://www.nationaltoursandtravels.com/#business"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.nationaltoursandtravels.com/images/og-img.jpeg"
+        },
+        "inLanguage": "en-IN"
+      }
+    ]
+  }
+  </script>
+
+</head>
+
+<body>
+
+  <!-- React Application -->
+  <div id="root"></div>
+
+  <noscript>
+    <main>
+      <h1>Pune to Goa Cab | Goa to Pune Cabs | National Travels</h1>
+
+      <p>
+        National Travels provides comfortable cab and taxi services
+        for Pune to Goa, Goa to Pune, Konkan sightseeing, airport
+        transfers, local journeys, outstation trips, corporate
+        transportation and family vacations across India.
+      </p>
+
+      <p>
+        Choose from Toyota Innova, Innova Crysta, Innova Hycross,
+        Maruti Ertiga, Toyota Rumion, Kia Carens, Swift Dzire
+        and Mini Bus rental options for your travel requirements.
+      </p>
+
+      <h2>Popular Cab Services</h2>
+
+      <ul>
+        <li>
+          <a href="/goa-to-pune-cabs">Goa to Pune Cabs</a>
+        </li>
+        <li>
+          <a href="/pune-to-goa-cab">Pune to Goa Cab</a>
+        </li>
+        <li>
+          <a href="/pune-to-konkan-cab-service">
+            Pune to Konkan Cab Service
+          </a>
+        </li>
+        <li>
+          <a href="/pune-outstation-cab-service">
+            Pune Outstation Cab Service
+          </a>
+        </li>
+        <li>
+          <a href="/pune-airport-cab">
+            Pune Airport Cab
+          </a>
+        </li>
+        <li>
+          <a href="/innova-crysta-on-rent-in-pune">
+            Innova Crysta on Rent in Pune
+          </a>
+        </li>
+        <li>
+          <a href="/ertiga-on-rent-in-pune">
+            Ertiga on Rent in Pune
+          </a>
+        </li>
+      </ul>
+
+      <h2>Contact National Travels</h2>
+
+      <p>
+        Call:
+        <a href="tel:+918177916099">+91 81779 16099</a>
+      </p>
+
+      <p>
+        Email:
+        <a href="mailto:booking@nationaltoursandtravels.com">
+          booking@nationaltoursandtravels.com
+        </a>
+      </p>
+
+      <p>
+        WhatsApp:
+        <a href="https://wa.me/918177916099">
+          +91 81779 16099
+        </a>
+      </p>
+
+      <address>
+        National Travels,
+        Sr. No. 68/1/1, Sai Vishnu Park,
+        Sapt Sange Colony Road, Tapkir Nagar,
+        Kalewadi, Pimpri-Chinchwad, Pune,
+        Maharashtra, India - 411017.
+      </address>
+
+      <p>
+        Website:
+        <a href="https://www.nationaltoursandtravels.com/">
+          www.nationaltoursandtravels.com
+        </a>
+      </p>
+    </main>
+  </noscript>
+
+</body>
 </html>

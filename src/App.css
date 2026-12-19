@@ -1,38 +1,4182 @@
-.App {
-  text-align: center;
+.bgg-darkk{
+  background-color: #192B51;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+a{
+  text-decoration: none !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+.nav-link {
+    color: #192B51 !important;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
+@media (max-width: 768px) {
+    .navbar-nav .nav-item {
+        border-bottom: 1px solid #192B51;
+    }
 }
 
-.App-link {
-  color: #61dafb;
+
+li{
+  list-style-type: none !important;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--------------------------------------------------------------
+# Page Header
+--------------------------------------------------------------*/
+.page-header {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    background-color: var(--gorent-black);
+    z-index: 1;
+}
+
+.page-header__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: .20;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.page-header__shape-1 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-repeat: no-repeat;
+    height: 87px;
+    z-index: -1;
+    animation: slide 50s linear infinite;
+    -webkit-animation: slide 50s linear infinite;
+}
+
+.page-header__inner {
+    position: relative;
+    display: block;
+    padding: 158px 0 167px;
+    z-index: 15;
+}
+
+.page-header__inner h3 {
+    font-size: 60px;
+    color: var(--gorent-white);
+    line-height: 1.3em;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.thm-breadcrumb__inner {
+    position: relative;
+    display: block;
+}
+
+.thm-breadcrumb {
+    position: relative;
+    display: block;
+}
+
+.thm-breadcrumb li {
+    position: relative;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 18px;
+    color: var(--gorent-white);
+    text-transform: uppercase;
+    font-family: var(--gorent-font-two);
+    -webkit-transition: all 500ms ease;
+    transition: all 500ms ease;
+}
+
+.thm-breadcrumb li+li {
+    margin-left: 5px;
+}
+
+.thm-breadcrumb li a {
+    position: relative;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 18px;
+    color: var(--gorent-white);
+    text-transform: uppercase;
+    -webkit-transition: all 500ms ease;
+    transition: all 500ms ease;
+}
+
+.thm-breadcrumb li:hover a {
+    color: var(--gorent-base);
+    opacity: 1;
+}
+
+.thm-breadcrumb li span {
+    font-size: 12px;
+    color: var(--gorent-base);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - TOP PLACES
+   LOGO BASED COLOUR COMBINATION
+========================================= */
+
+.topPlaces {
+    --nt-navy: #10264d;
+    --nt-dark: #09182f;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+    --nt-white: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    width: 100%;
+    padding: 22px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        135deg,
+        #e3ecfa 0%,
+        #ffffff 50%,
+        #fff0d5 100%
+    );
+
+    border: 1px solid #c9d8ed;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 30px rgba(16, 38, 77, 0.10);
+}
+
+.topPlaces,
+.topPlaces * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.topPlaces .sectionLead {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    margin: 0 0 7px;
+    padding: 20px 22px 30px;
+
+    background: linear-gradient(
+        120deg,
+        #09182f,
+        #10264d 45%,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border-left: 6px solid #f26522;
+    border-bottom: 4px solid #ffc107;
+    border-radius: 10px;
+
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    box-shadow: 0 6px 18px rgba(16, 38, 77, 0.20);
+}
+
+.topPlaces .sectionLead::before {
+    position: absolute;
+    top: -80px;
+    right: -40px;
+    z-index: -1;
+
+    width: 220px;
+    height: 220px;
+
+    content: "";
+
+    border: 28px solid rgba(255, 193, 7, 0.15);
+    border-radius: 50%;
+}
+
+.topPlaces .sectionLead::after {
+    position: absolute;
+    bottom: 13px;
+    left: 22px;
+
+    width: 100px;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border-radius: 20px;
+}
+
+/* =========================================
+   PLACE CARD
+========================================= */
+
+.topPlaces .placeCard {
+    --card-primary: #10264d;
+    --card-secondary: #204a87;
+    --card-bg-start: #dce8fa;
+    --card-bg-end: #f5f9ff;
+    --card-border: #b6cbed;
+    --card-text: #ffffff;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    width: 100%;
+    min-width: 0;
+    padding: 20px 16px 23px;
+
+    background: linear-gradient(
+        115deg,
+        var(--card-bg-start),
+        var(--card-bg-end)
+    );
+
+    border: 1px solid var(--card-border);
+    border-left: 5px solid var(--card-secondary);
+    border-radius: 11px;
+
+    box-shadow: 0 5px 18px rgba(16, 38, 77, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* LOGO COLOUR BOTTOM STRIP */
+
+.topPlaces .placeCard::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 50%,
+        #f26522 50%,
+        #f26522 82%,
+        #ffc107 82%,
+        #ffc107 100%
+    );
+}
+
+/* =========================================
+   NAVY BLUE CARD
+========================================= */
+
+.topPlaces .placeCard:nth-of-type(4n + 1) {
+    --card-primary: #10264d;
+    --card-secondary: #204a87;
+    --card-bg-start: #dce8fa;
+    --card-bg-end: #f5f9ff;
+    --card-border: #b6cbed;
+    --card-text: #ffffff;
+}
+
+/* =========================================
+   ORANGE CARD
+========================================= */
+
+.topPlaces .placeCard:nth-of-type(4n + 2) {
+    --card-primary: #b9430b;
+    --card-secondary: #f26522;
+    --card-bg-start: #ffdfc9;
+    --card-bg-end: #fff5ec;
+    --card-border: #f4bd96;
+    --card-text: #ffffff;
+}
+
+/* =========================================
+   GOLDEN YELLOW CARD
+========================================= */
+
+.topPlaces .placeCard:nth-of-type(4n + 3) {
+    --card-primary: #10264d;
+    --card-secondary: #ffc107;
+    --card-bg-start: #ffedb0;
+    --card-bg-end: #fff9e7;
+    --card-border: #e9cc73;
+    --card-text: #10264d;
+}
+
+/* =========================================
+   ROYAL BLUE CARD
+========================================= */
+
+.topPlaces .placeCard:nth-of-type(4n + 4) {
+    --card-primary: #10264d;
+    --card-secondary: #204a87;
+    --card-bg-start: #cedef5;
+    --card-bg-end: #edf4ff;
+    --card-border: #a8c1e5;
+    --card-text: #ffffff;
+}
+
+/* =========================================
+   CARD HOVER EFFECT
+========================================= */
+
+.topPlaces .placeCard:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--card-secondary);
+
+    box-shadow:
+        0 10px 25px rgba(16, 38, 77, 0.15),
+        0 0 0 2px var(--card-border);
+}
+
+.topPlaces .placeCard:focus-visible {
+    outline: 2px solid #204a87;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   NUMBER BADGE
+========================================= */
+
+.topPlaces .placeBadge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+
+    background: linear-gradient(
+        145deg,
+        var(--card-secondary),
+        var(--card-primary)
+    );
+
+    color: var(--card-text);
+
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1;
+
+    box-shadow:
+        0 0 0 2px var(--card-border),
+        0 5px 12px rgba(16, 38, 77, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+/* GOLDEN BADGE */
+
+.topPlaces .placeCard:nth-of-type(4n + 3) .placeBadge {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+}
+
+.topPlaces .placeCard:hover .placeBadge {
+    transform: scale(1.07);
+}
+
+/* =========================================
+   PLACE CONTENT
+========================================= */
+
+.topPlaces .placeBody {
+    flex: 1;
+    min-width: 0;
+}
+
+.topPlaces .placeTitle {
+    margin: 0 0 7px;
+
+    color: var(--card-primary);
+
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.topPlaces .placeDesc {
+    margin: 0;
+
+    color: #34465e;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   RIGHT ARROW
+========================================= */
+
+.topPlaces .placeArrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+
+    background: linear-gradient(
+        135deg,
+        var(--card-secondary),
+        var(--card-primary)
+    );
+
+    color: var(--card-text);
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1;
+
+    box-shadow: 0 4px 10px rgba(16, 38, 77, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+.topPlaces .placeCard:nth-of-type(4n + 3) .placeArrow {
+    background: #ffc107;
+    color: #10264d;
+}
+
+.topPlaces .placeCard:hover .placeArrow {
+    transform: translateX(3px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .topPlaces {
+        padding: 17px;
+        gap: 13px;
+    }
+
+    .topPlaces .sectionLead {
+        font-size: 20px;
+    }
+
+    .topPlaces .placeCard {
+        padding: 17px 14px 20px;
+        gap: 13px;
+    }
+
+    .topPlaces .placeBadge {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+
+        font-size: 18px;
+    }
+
+    .topPlaces .placeTitle {
+        font-size: 18px;
+    }
+
+    .topPlaces .placeDesc {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .topPlaces {
+        padding: 12px;
+        margin: 20px 0;
+        gap: 11px;
+
+        border-radius: 10px;
+    }
+
+    .topPlaces .sectionLead {
+        padding: 15px 14px 25px;
+
+        font-size: 17px;
+        line-height: 1.5;
+
+        border-left-width: 4px;
+        border-radius: 8px;
+    }
+
+    .topPlaces .sectionLead::after {
+        left: 14px;
+        bottom: 10px;
+
+        width: 65px;
+    }
+
+    .topPlaces .placeCard {
+        align-items: flex-start;
+        gap: 11px;
+
+        padding: 15px 11px 18px;
+
+        border-left-width: 4px;
+        border-radius: 8px;
+    }
+
+    .topPlaces .placeBadge {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+
+        font-size: 16px;
+
+        border-width: 2px;
+        border-radius: 8px;
+    }
+
+    .topPlaces .placeTitle {
+        margin-bottom: 5px;
+
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .topPlaces .placeDesc {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .topPlaces .placeArrow {
+        align-self: center;
+
+        width: 27px;
+        height: 27px;
+        flex-basis: 27px;
+
+        font-size: 21px;
+    }
+
+    .topPlaces .placeCard:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .topPlaces {
+        padding: 9px;
+    }
+
+    .topPlaces .placeCard {
+        gap: 9px;
+    }
+
+    .topPlaces .placeBadge {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+
+        font-size: 14px;
+    }
+
+    .topPlaces .placeArrow {
+        display: none;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .topPlaces .placeCard,
+    .topPlaces .placeBadge,
+    .topPlaces .placeArrow {
+        transition: none;
+    }
+
+    .topPlaces .placeCard:hover,
+    .topPlaces .placeCard:hover .placeBadge,
+    .topPlaces .placeCard:hover .placeArrow {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - SERVICES SECTION
+========================================= */
+
+.services-section {
+    --nt-navy: #10264d;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+    --nt-white: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    width: 100%;
+    padding: 22px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        135deg,
+        #e3ecfa,
+        #ffffff 50%,
+        #fff0d5
+    );
+
+    border: 1px solid #c9d8ed;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 30px rgba(16, 38, 77, 0.08);
+}
+
+.services-section,
+.services-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.services-section .service-card {
+    --service-primary: #10264d;
+    --service-secondary: #204a87;
+    --service-bg-start: #dce8fa;
+    --service-bg-end: #f5f9ff;
+    --service-border: #b6cbed;
+    --service-icon-color: #ffffff;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    width: 100%;
+    min-width: 0;
+    padding: 23px 20px 26px;
+
+    background: linear-gradient(
+        115deg,
+        var(--service-bg-start),
+        var(--service-bg-end)
+    );
+
+    border: 1px solid var(--service-border);
+    border-left: 6px solid var(--service-secondary);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(16, 38, 77, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.services-section .service-card::before {
+    position: absolute;
+    top: -55px;
+    right: -45px;
+    z-index: -1;
+
+    width: 170px;
+    height: 170px;
+
+    content: "";
+
+    border: 22px solid var(--service-secondary);
+    border-radius: 50%;
+
+    opacity: 0.06;
+    pointer-events: none;
+}
+
+/* LOGO COLOUR BOTTOM BORDER */
+
+.services-section .service-card::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 50%,
+        #f26522 50%,
+        #f26522 82%,
+        #ffc107 82%,
+        #ffc107 100%
+    );
+}
+
+/* =========================================
+   NAVY BLUE COLOUR CARD
+========================================= */
+
+.services-section .service-card:nth-child(4n + 1) {
+    --service-primary: #10264d;
+    --service-secondary: #204a87;
+    --service-bg-start: #dce8fa;
+    --service-bg-end: #f5f9ff;
+    --service-border: #b6cbed;
+    --service-icon-color: #ffffff;
+}
+
+/* =========================================
+   ORANGE COLOUR CARD
+========================================= */
+
+.services-section .service-card:nth-child(4n + 2) {
+    --service-primary: #a93e0c;
+    --service-secondary: #f26522;
+    --service-bg-start: #ffdfc9;
+    --service-bg-end: #fff5ec;
+    --service-border: #f4bd96;
+    --service-icon-color: #ffffff;
+}
+
+/* =========================================
+   GOLDEN YELLOW COLOUR CARD
+========================================= */
+
+.services-section .service-card:nth-child(4n + 3) {
+    --service-primary: #10264d;
+    --service-secondary: #ffc107;
+    --service-bg-start: #ffedb0;
+    --service-bg-end: #fff9e7;
+    --service-border: #e9cc73;
+    --service-icon-color: #10264d;
+}
+
+/* =========================================
+   ROYAL BLUE COLOUR CARD
+========================================= */
+
+.services-section .service-card:nth-child(4n + 4) {
+    --service-primary: #10264d;
+    --service-secondary: #204a87;
+    --service-bg-start: #cedef5;
+    --service-bg-end: #edf4ff;
+    --service-border: #a8c1e5;
+    --service-icon-color: #ffffff;
+}
+
+/* =========================================
+   SERVICE CARD HOVER
+========================================= */
+
+.services-section .service-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--service-secondary);
+
+    box-shadow:
+        0 12px 28px rgba(16, 38, 77, 0.14),
+        0 0 0 2px var(--service-border);
+}
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.services-section .service-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.services-section .service-content h4 {
+    margin: 0 0 10px;
+
+    color: var(--service-primary);
+
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+
+    transition: color 0.3s ease;
+}
+
+/* =========================================
+   COLOURFUL TITLE UNDERLINE
+========================================= */
+
+.services-section .service-content .line {
+    display: block;
+
+    width: 65px;
+    height: 4px;
+    margin: 0 0 12px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border: none;
+    border-radius: 20px;
+
+    transition: width 0.3s ease;
+}
+
+.services-section .service-card:hover .line {
+    width: 100px;
+}
+
+/* =========================================
+   SERVICE DESCRIPTION
+========================================= */
+
+.services-section .service-content p {
+    margin: 0;
+
+    color: #34465e;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   SERVICE ARROW ICON
+========================================= */
+
+.services-section .service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+    flex: 0 0 55px;
+
+    background: linear-gradient(
+        135deg,
+        var(--service-secondary),
+        var(--service-primary)
+    );
+
+    color: var(--service-icon-color);
+
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 3px var(--service-border),
+        0 5px 15px rgba(16, 38, 77, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.services-section .service-icon i {
+    display: block;
+
+    font-size: 20px;
+    line-height: 1;
+
+    transition: transform 0.3s ease;
+}
+
+/* GOLDEN YELLOW ICON */
+
+.services-section
+.service-card:nth-child(4n + 3)
+.service-icon {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+}
+
+/* ICON HOVER EFFECT */
+
+.services-section .service-card:hover .service-icon {
+    background: linear-gradient(
+        135deg,
+        #c74a10,
+        #a93e0c
+    );
+
+    color: #ffffff;
+
+    transform: scale(1.06);
+
+    box-shadow:
+        0 0 0 3px #ffdfc9,
+        0 6px 15px rgba(242, 101, 34, 0.25);
+}
+
+.services-section .service-card:hover .service-icon i {
+    transform: translateX(3px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .services-section {
+        padding: 17px;
+        gap: 14px;
+    }
+
+    .services-section .service-card {
+        padding: 19px 16px 23px;
+        gap: 16px;
+    }
+
+    .services-section .service-content h4 {
+        font-size: 18px;
+    }
+
+    .services-section .service-content p {
+        font-size: 13px;
+    }
+
+    .services-section .service-icon {
+        width: 47px;
+        height: 47px;
+        flex-basis: 47px;
+    }
+
+    .services-section .service-icon i {
+        font-size: 17px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .services-section {
+        padding: 12px;
+        margin: 20px 0;
+        gap: 12px;
+
+        border-radius: 10px;
+    }
+
+    .services-section .service-card {
+        align-items: center;
+        gap: 12px;
+
+        padding: 16px 12px 20px;
+
+        border-left-width: 4px;
+        border-radius: 9px;
+    }
+
+    .services-section .service-content h4 {
+        margin-bottom: 8px;
+
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .services-section .service-content .line {
+        width: 50px;
+        height: 3px;
+        margin-bottom: 9px;
+    }
+
+    .services-section .service-content p {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .services-section .service-icon {
+        width: 37px;
+        height: 37px;
+        flex-basis: 37px;
+
+        border-width: 2px;
+    }
+
+    .services-section .service-icon i {
+        font-size: 14px;
+    }
+
+    .services-section .service-card:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .services-section {
+        padding: 9px;
+    }
+
+    .services-section .service-card {
+        gap: 9px;
+        padding: 14px 10px 18px;
+    }
+
+    .services-section .service-icon {
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
+    }
+
+    .services-section .service-icon i {
+        font-size: 12px;
+    }
+
+    .services-section .service-content h4 {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .services-section .service-card,
+    .services-section .service-icon,
+    .services-section .service-icon i,
+    .services-section .service-content .line {
+        transition: none;
+    }
+
+    .services-section .service-card:hover,
+    .services-section .service-card:hover .service-icon,
+    .services-section .service-card:hover .service-icon i {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - KEYWORD GRID
+========================================= */
+
+.keyword-grid {
+    --nt-navy: #10264d;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    width: 100%;
+    padding: 20px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        135deg,
+        #e3ecfa,
+        #ffffff 50%,
+        #fff0d5
+    );
+
+    border: 1px solid #c9d8ed;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 25px rgba(16, 38, 77, 0.08);
+}
+
+.keyword-grid,
+.keyword-grid * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   KEYWORD ITEM
+========================================= */
+
+.keyword-grid .keyword-item {
+    --keyword-primary: #10264d;
+    --keyword-secondary: #204a87;
+    --keyword-bg-start: #dce8fa;
+    --keyword-bg-end: #f5f9ff;
+    --keyword-border: #b6cbed;
+    --keyword-icon-text: #ffffff;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 55px;
+    padding: 12px 14px;
+
+    background: linear-gradient(
+        120deg,
+        var(--keyword-bg-start),
+        var(--keyword-bg-end)
+    );
+
+    color: var(--keyword-primary);
+
+    border: 1px solid var(--keyword-border);
+    border-left: 4px solid var(--keyword-secondary);
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+
+    box-shadow: 0 3px 10px rgba(16, 38, 77, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* =========================================
+   NAVY BLUE COMBINATION
+========================================= */
+
+.keyword-grid .keyword-item:nth-child(4n + 1) {
+    --keyword-primary: #10264d;
+    --keyword-secondary: #204a87;
+    --keyword-bg-start: #dce8fa;
+    --keyword-bg-end: #f5f9ff;
+    --keyword-border: #b6cbed;
+    --keyword-icon-text: #ffffff;
+}
+
+/* =========================================
+   ORANGE COMBINATION
+========================================= */
+
+.keyword-grid .keyword-item:nth-child(4n + 2) {
+    --keyword-primary: #a93e0c;
+    --keyword-secondary: #f26522;
+    --keyword-bg-start: #ffe1cc;
+    --keyword-bg-end: #fff5ec;
+    --keyword-border: #f4bd96;
+    --keyword-icon-text: #ffffff;
+}
+
+/* =========================================
+   GOLDEN YELLOW COMBINATION
+========================================= */
+
+.keyword-grid .keyword-item:nth-child(4n + 3) {
+    --keyword-primary: #10264d;
+    --keyword-secondary: #ffc107;
+    --keyword-bg-start: #ffedb0;
+    --keyword-bg-end: #fff9e7;
+    --keyword-border: #e9cc73;
+    --keyword-icon-text: #10264d;
+}
+
+/* =========================================
+   ROYAL BLUE COMBINATION
+========================================= */
+
+.keyword-grid .keyword-item:nth-child(4n + 4) {
+    --keyword-primary: #10264d;
+    --keyword-secondary: #204a87;
+    --keyword-bg-start: #cedef5;
+    --keyword-bg-end: #edf4ff;
+    --keyword-border: #a8c1e5;
+    --keyword-icon-text: #ffffff;
+}
+
+/* =========================================
+   KEYWORD BULLET ICON
+========================================= */
+
+.keyword-grid .keyword-bullet {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+
+    background: linear-gradient(
+        135deg,
+        var(--keyword-secondary),
+        var(--keyword-primary)
+    );
+
+    color: var(--keyword-icon-text);
+
+    border-radius: 5px;
+
+    font-size: 0;
+    line-height: 1;
+
+    box-shadow: 0 3px 8px rgba(16, 38, 77, 0.15);
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+/* REPLACE DASH WITH ARROW */
+
+.keyword-grid .keyword-bullet::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+
+    transform: translateX(-1px) rotate(45deg);
+}
+
+/* GOLDEN YELLOW BULLET */
+
+.keyword-grid
+.keyword-item:nth-child(4n + 3)
+.keyword-bullet {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+}
+
+/* =========================================
+   LOGO COLOUR BOTTOM STRIP
+========================================= */
+
+.keyword-grid .keyword-item::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 50%,
+        #f26522 50%,
+        #f26522 80%,
+        #ffc107 80%,
+        #ffc107 100%
+    );
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.keyword-grid .keyword-item:hover {
+    background: linear-gradient(
+        120deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border-color: #204a87;
+    border-left-color: #ffc107;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(16, 38, 77, 0.18);
+}
+
+.keyword-grid .keyword-item:hover .keyword-bullet {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+
+    transform: translateX(2px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .keyword-grid {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .keyword-grid .keyword-item {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+
+    .keyword-grid .keyword-bullet {
+        width: 23px;
+        height: 23px;
+        flex-basis: 23px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .keyword-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        padding: 12px;
+        margin: 20px 0;
+        gap: 9px;
+
+        border-radius: 10px;
+    }
+
+    .keyword-grid .keyword-item {
+        min-height: 48px;
+        padding: 10px 12px;
+
+        font-size: 13px;
+        line-height: 1.6;
+
+        border-left-width: 3px;
+        border-radius: 6px;
+    }
+
+    .keyword-grid .keyword-bullet {
+        width: 22px;
+        height: 22px;
+        flex-basis: 22px;
+    }
+
+    .keyword-grid .keyword-item:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .keyword-grid {
+        padding: 9px;
+    }
+
+    .keyword-grid .keyword-item {
+        padding: 9px;
+        gap: 8px;
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .keyword-grid .keyword-item,
+    .keyword-grid .keyword-bullet {
+        transition: none;
+    }
+
+    .keyword-grid .keyword-item:hover,
+    .keyword-grid .keyword-item:hover .keyword-bullet {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - WHY CHOOSE SECTION
+========================================= */
+
+.why-choose-section {
+    --nt-navy: #10264d;
+    --nt-dark: #09182f;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+
+    position: relative;
+
+    width: 100%;
+    padding: 30px 24px;
+    margin: 30px 0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(255, 193, 7, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #e7effb,
+            #ffffff 50%,
+            #fff4df
+        );
+
+    border: 1px solid #d0ddef;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(16, 38, 77, 0.08);
+}
+
+.why-choose-section,
+.why-choose-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.why-choose-section .section-title {
+    position: relative;
+
+    margin: 0 0 30px;
+    padding: 0 0 18px;
+
+    color: #10264d !important;
+
+    font-size: clamp(25px, 3vw, 35px);
+    font-weight: 800;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.why-choose-section .section-title span {
+    color: #d95515;
+    font-weight: 850;
+}
+
+.why-choose-section .section-title::after {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+
+    width: 110px;
+    height: 5px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 45%,
+        #f26522 45%,
+        #f26522 80%,
+        #ffc107 80%,
+        #ffc107 100%
+    );
+
+    border-radius: 20px;
+
+    transform: translateX(-50%);
+}
+
+/* =========================================
+   BENTO GRID LAYOUT
+========================================= */
+
+.why-choose-section .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 17px;
+
+    width: 100%;
+}
+
+/* =========================================
+   BENTO CARD
+========================================= */
+
+.why-choose-section .bento-card {
+    --bento-bg-start: #09182f;
+    --bento-bg-end: #204a87;
+    --bento-title: #ffffff;
+    --bento-description: #dce8fa;
+    --bento-number-bg: #ffc107;
+    --bento-number-text: #10264d;
+    --bento-accent: #f26522;
+    --bento-border: #204a87;
+    --bento-decoration: #ffffff;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 220px;
+
+    padding: 23px 20px;
+
+    background: linear-gradient(
+        145deg,
+        var(--bento-bg-start),
+        var(--bento-bg-end)
+    );
+
+    border: 1px solid var(--bento-border);
+    border-bottom: 5px solid var(--bento-accent);
+    border-radius: 14px;
+
+    box-shadow: 0 6px 20px rgba(16, 38, 77, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* =========================================
+   DECORATIVE ROAD INSPIRED CURVES
+========================================= */
+
+.why-choose-section .bento-card::before {
+    position: absolute;
+    top: -85px;
+    right: -85px;
+    z-index: -1;
+
+    width: 220px;
+    height: 220px;
+
+    content: "";
+
+    border: 25px solid var(--bento-decoration);
+    border-radius: 50%;
+
+    opacity: 0.07;
+    pointer-events: none;
+}
+
+.why-choose-section .bento-card::after {
+    position: absolute;
+    top: -72px;
+    right: -72px;
+    z-index: -1;
+
+    width: 194px;
+    height: 194px;
+
+    content: "";
+
+    border: 2px dashed var(--bento-decoration);
+    border-radius: 50%;
+
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+/* =========================================
+   CARD 01 - PREMIUM NAVY BLUE
+========================================= */
+
+.why-choose-section .bento-card:nth-child(6n + 1) {
+    --bento-bg-start: #09182f;
+    --bento-bg-end: #204a87;
+    --bento-title: #ffffff;
+    --bento-description: #dce8fa;
+    --bento-number-bg: #ffc107;
+    --bento-number-text: #10264d;
+    --bento-accent: #f26522;
+    --bento-border: #204a87;
+    --bento-decoration: #ffffff;
+}
+
+/* =========================================
+   CARD 02 - GOLDEN CREAM
+========================================= */
+
+.why-choose-section .bento-card:nth-child(6n + 2) {
+    --bento-bg-start: #ffedbd;
+    --bento-bg-end: #fffaf0;
+    --bento-title: #10264d;
+    --bento-description: #594b35;
+    --bento-number-bg: #b9430b;
+    --bento-number-text: #ffffff;
+    --bento-accent: #ffc107;
+    --bento-border: #e9cc73;
+    --bento-decoration: #10264d;
+}
+
+/* =========================================
+   CARD 03 - RICH ORANGE
+========================================= */
+
+.why-choose-section .bento-card:nth-child(6n + 3) {
+    --bento-bg-start: #ffdbc2;
+    --bento-bg-end: #fff3e8;
+    --bento-title: #a93e0c;
+    --bento-description: #65432d;
+    --bento-number-bg: #b9430b;
+    --bento-number-text: #ffffff;
+    --bento-accent: #f26522;
+    --bento-border: #f1bb94;
+    --bento-decoration: #b9430b;
+}
+
+/* =========================================
+   CARD 04 - ROYAL BLUE
+========================================= */
+
+.why-choose-section .bento-card:nth-child(6n + 4) {
+    --bento-bg-start: #204a87;
+    --bento-bg-end: #10264d;
+    --bento-title: #ffffff;
+    --bento-description: #e3edff;
+    --bento-number-bg: #ffc107;
+    --bento-number-text: #10264d;
+    --bento-accent: #ffc107;
+    --bento-border: #204a87;
+    --bento-decoration: #ffffff;
+}
+
+/* =========================================
+   CARD 05 - SOFT BLUE
+========================================= */
+
+.why-choose-section .bento-card:nth-child(6n + 5) {
+    --bento-bg-start: #d3e2fa;
+    --bento-bg-end: #f3f7ff;
+    --bento-title: #10264d;
+    --bento-description: #34465e;
+    --bento-number-bg: #10264d;
+    --bento-number-text: #ffffff;
+    --bento-accent: #204a87;
+    --bento-border: #b6cbed;
+    --bento-decoration: #204a87;
+}
+
+/* =========================================
+   CARD 06 - PREMIUM GOLDEN YELLOW
+========================================= */
+
+.why-choose-section .bento-card:nth-child(6n + 6) {
+    --bento-bg-start: #ffc107;
+    --bento-bg-end: #ffdf77;
+    --bento-title: #10264d;
+    --bento-description: #493d20;
+    --bento-number-bg: #10264d;
+    --bento-number-text: #ffffff;
+    --bento-accent: #f26522;
+    --bento-border: #e6ad00;
+    --bento-decoration: #10264d;
+}
+
+/* =========================================
+   NUMBER BADGE
+========================================= */
+
+.why-choose-section .bento-number {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+
+    margin-bottom: 20px;
+
+    background: var(--bento-number-bg);
+    color: var(--bento-number-text);
+
+    border: 2px solid rgba(255, 255, 255, 0.65);
+    border-radius: 13px 13px 13px 3px;
+
+    font-size: 23px;
+    font-weight: 850;
+    line-height: 1;
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        border-radius 0.3s ease;
+}
+
+/* =========================================
+   CARD HEADING
+========================================= */
+
+.why-choose-section .bento-card h4 {
+    position: relative;
+
+    width: 100%;
+
+    margin: 0 0 12px;
+    padding: 0 0 13px;
+
+    color: var(--bento-title);
+
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.45;
+
+    overflow-wrap: anywhere;
+}
+
+.why-choose-section .bento-card h4::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 48px;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #f26522 65%,
+        #ffc107 65%
+    );
+
+    border-radius: 10px;
+
+    transition: width 0.3s ease;
+}
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+.why-choose-section .bento-card p {
+    width: 100%;
+
+    margin: 0;
+
+    color: var(--bento-description);
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   PREMIUM HOVER EFFECT
+========================================= */
+
+.why-choose-section .bento-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 28px rgba(16, 38, 77, 0.18);
+}
+
+.why-choose-section .bento-card:hover .bento-number {
+    transform: translateY(-3px) rotate(-5deg);
+
+    border-radius: 13px;
+}
+
+.why-choose-section .bento-card:hover h4::after {
+    width: 85px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .why-choose-section {
+        padding: 24px 18px;
+    }
+
+    .why-choose-section .bento-grid {
+        gap: 14px;
+    }
+
+    .why-choose-section .bento-card {
+        min-height: 200px;
+        padding: 20px 16px;
+    }
+
+    .why-choose-section .bento-number {
+        width: 49px;
+        height: 49px;
+
+        margin-bottom: 16px;
+
+        font-size: 20px;
+    }
+
+    .why-choose-section .bento-card h4 {
+        font-size: 18px;
+    }
+
+    .why-choose-section .bento-card p {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .why-choose-section {
+        padding: 20px 12px;
+        margin: 20px 0;
+
+        border-radius: 12px;
+    }
+
+    .why-choose-section .section-title {
+        margin-bottom: 22px;
+        padding-bottom: 15px;
+
+        font-size: 25px;
+    }
+
+    .why-choose-section .section-title::after {
+        width: 85px;
+        height: 4px;
+    }
+
+    .why-choose-section .bento-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 13px;
+    }
+
+    .why-choose-section .bento-card {
+        min-height: auto;
+
+        padding: 20px 17px;
+
+        border-bottom-width: 4px;
+        border-radius: 11px;
+    }
+
+    .why-choose-section .bento-number {
+        width: 45px;
+        height: 45px;
+
+        margin-bottom: 14px;
+
+        font-size: 18px;
+        border-radius: 10px 10px 10px 3px;
+    }
+
+    .why-choose-section .bento-card h4 {
+        margin-bottom: 10px;
+        padding-bottom: 11px;
+
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .why-choose-section .bento-card p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .why-choose-section .bento-card::before {
+        width: 180px;
+        height: 180px;
+
+        top: -65px;
+        right: -65px;
+    }
+
+    .why-choose-section .bento-card::after {
+        width: 154px;
+        height: 154px;
+
+        top: -52px;
+        right: -52px;
+    }
+
+    .why-choose-section .bento-card:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .why-choose-section {
+        padding: 17px 9px;
+    }
+
+    .why-choose-section .section-title {
+        font-size: 22px;
+    }
+
+    .why-choose-section .bento-card {
+        padding: 17px 14px;
+    }
+
+    .why-choose-section .bento-card h4 {
+        font-size: 16px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .why-choose-section .bento-card,
+    .why-choose-section .bento-number,
+    .why-choose-section .bento-card h4::after {
+        transition: none;
+    }
+
+    .why-choose-section .bento-card:hover,
+    .why-choose-section .bento-card:hover .bento-number {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - FAQ SECTION
+========================================= */
+
+.twm-faq-section-1 {
+    --faq-navy: #10264d;
+    --faq-dark: #09182f;
+    --faq-blue: #204a87;
+    --faq-orange: #f26522;
+    --faq-yellow: #ffc107;
+
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.twm-faq-section-1 *,
+.twm-faq-section-1 *::before,
+.twm-faq-section-1 *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   FAQ MAIN WRAPPER
+========================================= */
+
+.twm-faq-section-1 .twm-faq-info-wrap {
+    position: relative;
+
+    width: 100%;
+    padding: 22px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(255, 193, 7, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #e3ecfa,
+            #ffffff 50%,
+            #fff1d8
+        );
+
+    border: 1px solid #c9d8ed;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(16, 38, 77, 0.09);
+}
+
+/* =========================================
+   PREMIUM FAQ HEADING
+========================================= */
+
+.twm-faq-section-1 .section-head {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 26px 24px 32px;
+    margin: 0 0 24px;
+
+    background: linear-gradient(
+        120deg,
+        #09182f,
+        #10264d 50%,
+        #204a87
+    );
+
+    border-left: 6px solid #f26522;
+    border-bottom: 4px solid #ffc107;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 20px rgba(16, 38, 77, 0.18);
+}
+
+.twm-faq-section-1 .section-head::before {
+    position: absolute;
+    top: -100px;
+    right: -65px;
+    z-index: -1;
+
+    width: 260px;
+    height: 260px;
+
+    content: "";
+
+    border: 30px solid rgba(255, 193, 7, 0.12);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.twm-faq-section-1 .section-head::after {
+    position: absolute;
+    bottom: 13px;
+    left: 24px;
+
+    width: 105px;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border-radius: 20px;
+}
+
+/* =========================================
+   FAQ HEADING LABEL
+========================================= */
+
+.twm-faq-section-1 .nt-faq-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 12px;
+    margin-bottom: 14px;
+
+    background: rgba(255, 193, 7, 0.12);
+    color: #ffd675;
+
+    border: 1px solid rgba(255, 193, 7, 0.35);
+    border-radius: 6px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+.twm-faq-section-1 .nt-faq-label i {
+    font-size: 15px;
+}
+
+/* =========================================
+   FAQ MAIN TITLE
+========================================= */
+
+.twm-faq-section-1 .twm-large-title {
+    margin: 0 0 12px;
+
+    color: #ffffff !important;
+
+    font-size: clamp(23px, 3vw, 32px);
+    font-weight: 800;
+    line-height: 1.45;
+
+    overflow-wrap: anywhere;
+}
+
+.twm-faq-section-1 .twm-large-title span {
+    color: #ffc107;
+    font-weight: 850;
+}
+
+.twm-faq-section-1 .nt-faq-description {
+    margin: 0;
+
+    color: #dce8fa;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   FAQ ACCORDION WRAPPER
+========================================= */
+
+.twm-faq-section-1 .twm-faq-info {
+    width: 100%;
+    min-width: 0;
+}
+
+.twm-faq-section-1 .accordion {
+    width: 100%;
+
+    --bs-accordion-border-width: 0;
+    --bs-accordion-btn-focus-box-shadow: none;
+    --bs-accordion-active-bg: #10264d;
+    --bs-accordion-active-color: #ffffff;
+}
+
+/* =========================================
+   FAQ ACCORDION ITEM
+========================================= */
+
+.twm-faq-section-1 .accordion-item {
+    --faq-item-primary: #10264d;
+    --faq-item-accent: #204a87;
+    --faq-item-background: #e1ebfc;
+    --faq-item-light: #f5f9ff;
+    --faq-item-border: #b6cbed;
+
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    margin-bottom: 14px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--faq-item-border);
+    border-left: 5px solid var(--faq-item-accent);
+    border-radius: 10px !important;
+
+    box-shadow: 0 4px 15px rgba(16, 38, 77, 0.07);
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.twm-faq-section-1 .accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   NAVY BLUE COMBINATION
+========================================= */
+
+.twm-faq-section-1 .accordion-item:nth-child(4n + 1) {
+    --faq-item-primary: #10264d;
+    --faq-item-accent: #204a87;
+    --faq-item-background: #dce8fa;
+    --faq-item-light: #f5f9ff;
+    --faq-item-border: #b6cbed;
+}
+
+/* =========================================
+   ORANGE COMBINATION
+========================================= */
+
+.twm-faq-section-1 .accordion-item:nth-child(4n + 2) {
+    --faq-item-primary: #a93e0c;
+    --faq-item-accent: #f26522;
+    --faq-item-background: #ffdfc9;
+    --faq-item-light: #fff5ec;
+    --faq-item-border: #f4bd96;
+}
+
+/* =========================================
+   GOLDEN YELLOW COMBINATION
+========================================= */
+
+.twm-faq-section-1 .accordion-item:nth-child(4n + 3) {
+    --faq-item-primary: #10264d;
+    --faq-item-accent: #ffc107;
+    --faq-item-background: #ffedb0;
+    --faq-item-light: #fff9e7;
+    --faq-item-border: #e9cc73;
+}
+
+/* =========================================
+   ROYAL BLUE COMBINATION
+========================================= */
+
+.twm-faq-section-1 .accordion-item:nth-child(4n + 4) {
+    --faq-item-primary: #10264d;
+    --faq-item-accent: #204a87;
+    --faq-item-background: #cedef5;
+    --faq-item-light: #edf4ff;
+    --faq-item-border: #a8c1e5;
+}
+
+/* =========================================
+   ACCORDION QUESTION
+========================================= */
+
+.twm-faq-section-1 .accordion-header {
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+}
+
+.twm-faq-section-1 .accordion-button {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 17px 18px;
+
+    background: linear-gradient(
+        115deg,
+        var(--faq-item-background),
+        var(--faq-item-light)
+    );
+
+    color: var(--faq-item-primary);
+
+    border: 0;
+    border-radius: 0 !important;
+    outline: none;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.6;
+    text-align: left;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    box-shadow: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+/* =========================================
+   AUTOMATIC QUESTION NUMBER
+========================================= */
+
+.twm-faq-section-1 .accordion {
+    counter-reset: faq-counter;
+}
+
+.twm-faq-section-1 .accordion-item {
+    counter-increment: faq-counter;
+}
+
+.twm-faq-section-1 .accordion-button::before {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+    flex: 0 0 39px;
+
+    content: counter(faq-counter, decimal-leading-zero);
+
+    background: linear-gradient(
+        135deg,
+        var(--faq-item-accent),
+        var(--faq-item-primary)
+    );
+
+    color: #ffffff;
+
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1;
+
+    box-shadow: 0 3px 10px rgba(16, 38, 77, 0.12);
+}
+
+/* GOLDEN NUMBER */
+
+.twm-faq-section-1
+.accordion-item:nth-child(4n + 3)
+.accordion-button::before {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+}
+
+/* =========================================
+   PLUS ICON
+========================================= */
+
+.twm-faq-section-1 .accordion-button::after {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+
+    margin-left: auto;
+
+    content: "+";
+
+    background: #ffffff;
+    background-image: none !important;
+
+    color: #10264d;
+
+    border: 1px solid var(--faq-item-border);
+    border-radius: 50%;
+
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+
+    transform: none !important;
+
+    box-shadow: 0 3px 10px rgba(16, 38, 77, 0.08);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+/* =========================================
+   ACTIVE ACCORDION QUESTION
+========================================= */
+
+.twm-faq-section-1 .accordion-button:not(.collapsed) {
+    background: linear-gradient(
+        115deg,
+        #09182f,
+        #10264d 50%,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    box-shadow: none !important;
+}
+
+.twm-faq-section-1
+.accordion-button:not(.collapsed)::before {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+
+    border-color: rgba(255, 255, 255, 0.65);
+}
+
+.twm-faq-section-1
+.accordion-button:not(.collapsed)::after {
+    content: "−";
+
+    background: #ffc107;
+    color: #10264d;
+
+    border-color: #ffc107;
+
+    transform: none !important;
+}
+
+/* ACTIVE CARD BORDER */
+
+.twm-faq-section-1
+.accordion-item:has(.accordion-button:not(.collapsed)) {
+    border-color: #204a87;
+    border-left-color: #f26522;
+
+    box-shadow: 0 7px 22px rgba(16, 38, 77, 0.13);
+}
+
+/* =========================================
+   FAQ ANSWER CONTENT
+========================================= */
+
+.twm-faq-section-1 .accordion-body {
+    position: relative;
+
+    padding: 20px 22px 26px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f5f8fd
+    );
+
+    color: #34465e;
+
+    border-top: 3px solid #ffc107;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.9;
+
+    overflow-wrap: anywhere;
+}
+
+.twm-faq-section-1 .accordion-body p {
+    margin: 0 0 12px;
+
+    color: #34465e;
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.twm-faq-section-1 .accordion-body p:last-child {
+    margin-bottom: 0;
+}
+
+.twm-faq-section-1 .accordion-body strong {
+    color: #10264d;
+    font-weight: 750;
+}
+
+.twm-faq-section-1 .accordion-body a {
+    color: #b9430b;
+    font-weight: 650;
+    text-decoration: underline;
+}
+
+/* ANSWER BOTTOM COLOUR STRIP */
+
+.twm-faq-section-1 .accordion-body::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 50%,
+        #f26522 50%,
+        #f26522 82%,
+        #ffc107 82%,
+        #ffc107 100%
+    );
+}
+
+/* =========================================
+   HOVER AND FOCUS EFFECT
+========================================= */
+
+.twm-faq-section-1 .accordion-item:hover {
+    border-color: var(--faq-item-accent);
+
+    box-shadow: 0 7px 20px rgba(16, 38, 77, 0.12);
+}
+
+.twm-faq-section-1 .accordion-button.collapsed:hover {
+    background: linear-gradient(
+        115deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+}
+
+.twm-faq-section-1
+.accordion-button.collapsed:hover::before,
+.twm-faq-section-1
+.accordion-button.collapsed:hover::after {
+    background: #ffc107;
+    color: #10264d;
+}
+
+.twm-faq-section-1 .accordion-button:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: -4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .twm-faq-section-1 .twm-faq-info-wrap {
+        padding: 17px;
+    }
+
+    .twm-faq-section-1 .section-head {
+        padding: 22px 20px 28px;
+        margin-bottom: 20px;
+    }
+
+    .twm-faq-section-1 .twm-large-title {
+        font-size: 26px;
+    }
+
+    .twm-faq-section-1 .accordion-button {
+        padding: 15px;
+        gap: 12px;
+
+        font-size: 15px;
+    }
+
+    .twm-faq-section-1 .accordion-body {
+        padding: 18px 17px 23px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .twm-faq-section-1 {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .twm-faq-section-1 .twm-faq-info-wrap {
+        padding: 12px;
+
+        border-radius: 12px;
+    }
+
+    .twm-faq-section-1 .section-head {
+        padding: 18px 14px 27px;
+        margin-bottom: 17px;
+
+        border-left-width: 4px;
+        border-radius: 9px;
+    }
+
+    .twm-faq-section-1 .section-head::after {
+        left: 14px;
+        bottom: 10px;
+
+        width: 75px;
+        height: 3px;
+    }
+
+    .twm-faq-section-1 .nt-faq-label {
+        padding: 7px 9px;
+        margin-bottom: 11px;
+
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .twm-faq-section-1 .twm-large-title {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    .twm-faq-section-1 .nt-faq-description {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .twm-faq-section-1 .accordion-item {
+        margin-bottom: 11px;
+
+        border-left-width: 4px;
+        border-radius: 8px !important;
+    }
+
+    .twm-faq-section-1 .accordion-button {
+        min-height: 60px;
+        padding: 13px 10px;
+        gap: 9px;
+
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .twm-faq-section-1 .accordion-button::before {
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
+
+        font-size: 12px;
+
+        border-radius: 6px;
+    }
+
+    .twm-faq-section-1 .accordion-button::after {
+        width: 26px;
+        height: 26px;
+        flex-basis: 26px;
+
+        font-size: 20px;
+    }
+
+    .twm-faq-section-1 .accordion-body {
+        padding: 15px 13px 20px;
+
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .twm-faq-section-1 .accordion-body p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .twm-faq-section-1 .twm-faq-info-wrap {
+        padding: 8px;
+    }
+
+    .twm-faq-section-1 .twm-large-title {
+        font-size: 20px;
+    }
+
+    .twm-faq-section-1 .accordion-button {
+        padding: 12px 8px;
+        gap: 7px;
+
+        font-size: 13px;
+    }
+
+    .twm-faq-section-1 .accordion-button::before {
+        width: 27px;
+        height: 27px;
+        flex-basis: 27px;
+
+        font-size: 11px;
+    }
+
+    .twm-faq-section-1 .accordion-button::after {
+        width: 23px;
+        height: 23px;
+        flex-basis: 23px;
+
+        font-size: 18px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .twm-faq-section-1 .accordion-item,
+    .twm-faq-section-1 .accordion-button,
+    .twm-faq-section-1 .accordion-button::after,
+    .twm-faq-section-1 .collapsing {
+        transition: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - ROUTE LIST
+========================================= */
+
+.routeList {
+    --route-navy: #10264d;
+    --route-blue: #204a87;
+    --route-orange: #f26522;
+    --route-yellow: #ffc107;
+
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+
+    width: 100%;
+    padding: 18px;
+    margin: 20px 0;
+
+    background: linear-gradient(
+        135deg,
+        #e3ecfa,
+        #ffffff 50%,
+        #fff0d5
+    );
+
+    border: 1px solid #c9d8ed;
+    border-radius: 14px;
+
+    box-shadow: 0 6px 25px rgba(16, 38, 77, 0.08);
+}
+
+.routeList,
+.routeList * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   ROUTE ITEM
+========================================= */
+
+.routeList .routeItem {
+    --route-primary: #10264d;
+    --route-secondary: #204a87;
+    --route-bg-start: #dce8fa;
+    --route-bg-end: #f5f9ff;
+    --route-border: #b6cbed;
+    --route-arrow-bg: #204a87;
+    --route-arrow-text: #ffffff;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 95px;
+    padding: 12px 14px 15px;
+
+    background: linear-gradient(
+        115deg,
+        var(--route-bg-start),
+        var(--route-bg-end)
+    );
+
+    border: 1px solid var(--route-border);
+    border-left: 5px solid var(--route-secondary);
+    border-radius: 11px;
+
+    text-decoration: none !important;
+
+    box-shadow: 0 4px 15px rgba(16, 38, 77, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* =========================================
+   LOGO COLOUR BOTTOM STRIP
+========================================= */
+
+.routeList .routeItem::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 50%,
+        #f26522 50%,
+        #f26522 82%,
+        #ffc107 82%,
+        #ffc107 100%
+    );
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.routeList .routeItem::before {
+    position: absolute;
+    top: -60px;
+    right: -45px;
+    z-index: -1;
+
+    width: 160px;
+    height: 160px;
+
+    content: "";
+
+    border: 20px solid var(--route-secondary);
+    border-radius: 50%;
+
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+/* =========================================
+   CARD 01 - ROYAL BLUE
+========================================= */
+
+.routeList .routeItem:nth-child(5n + 1) {
+    --route-primary: #10264d;
+    --route-secondary: #204a87;
+    --route-bg-start: #dce8fa;
+    --route-bg-end: #f5f9ff;
+    --route-border: #b6cbed;
+    --route-arrow-bg: #204a87;
+    --route-arrow-text: #ffffff;
+}
+
+/* =========================================
+   CARD 02 - RICH ORANGE
+========================================= */
+
+.routeList .routeItem:nth-child(5n + 2) {
+    --route-primary: #a93e0c;
+    --route-secondary: #f26522;
+    --route-bg-start: #ffdfc9;
+    --route-bg-end: #fff5ec;
+    --route-border: #f4bd96;
+    --route-arrow-bg: #b9430b;
+    --route-arrow-text: #ffffff;
+}
+
+/* =========================================
+   CARD 03 - GOLDEN YELLOW
+========================================= */
+
+.routeList .routeItem:nth-child(5n + 3) {
+    --route-primary: #10264d;
+    --route-secondary: #ffc107;
+    --route-bg-start: #ffedb0;
+    --route-bg-end: #fff9e7;
+    --route-border: #e9cc73;
+    --route-arrow-bg: #ffc107;
+    --route-arrow-text: #10264d;
+}
+
+/* =========================================
+   CARD 04 - PREMIUM DARK NAVY
+========================================= */
+
+.routeList .routeItem:nth-child(5n + 4) {
+    --route-primary: #ffffff;
+    --route-secondary: #ffc107;
+    --route-bg-start: #09182f;
+    --route-bg-end: #204a87;
+    --route-border: #204a87;
+    --route-arrow-bg: #ffc107;
+    --route-arrow-text: #10264d;
+}
+
+/* =========================================
+   CARD 05 - SOFT BLUE
+========================================= */
+
+.routeList .routeItem:nth-child(5n + 5) {
+    --route-primary: #10264d;
+    --route-secondary: #204a87;
+    --route-bg-start: #cedef5;
+    --route-bg-end: #edf4ff;
+    --route-border: #a8c1e5;
+    --route-arrow-bg: #10264d;
+    --route-arrow-text: #ffffff;
+}
+
+/* =========================================
+   ROUTE IMAGE THUMBNAIL
+========================================= */
+
+.routeList .routeThumb {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 110px;
+    height: 78px;
+    flex: 0 0 110px;
+
+    background: #ffffff;
+
+    border: 3px solid #ffffff;
+    border-radius: 9px;
+
+    box-shadow:
+        0 0 0 1px var(--route-border),
+        0 4px 12px rgba(16, 38, 77, 0.15);
+}
+
+.routeList .routeThumb img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 6px;
+
+    transition: transform 0.45s ease;
+}
+
+/* IMAGE HOVER ZOOM */
+
+.routeList .routeItem:hover .routeThumb img {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   ROUTE CONTENT
+========================================= */
+
+.routeList .routeMeta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    flex: 1;
+    min-width: 0;
+    gap: 9px;
+}
+
+/* ROUTE TITLE */
+
+.routeList .routeTitle {
+    width: 100%;
+    margin: 0;
+
+    color: var(--route-primary);
+
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.55;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    transition: color 0.3s ease;
+}
+
+/* =========================================
+   COLOURFUL TITLE UNDERLINE
+========================================= */
+
+.routeList .routeUnderline {
+    display: block;
+
+    width: 48px;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border: none;
+    border-radius: 20px;
+
+    transition: width 0.3s ease;
+}
+
+.routeList .routeItem:hover .routeUnderline {
+    width: 80px;
+    max-width: 100%;
+}
+
+/* =========================================
+   ROUTE ARROW
+========================================= */
+
+.routeList .routeArrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 37px;
+    height: 37px;
+    flex: 0 0 37px;
+
+    background: var(--route-arrow-bg);
+    color: var(--route-arrow-text);
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1;
+
+    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+/* =========================================
+   PREMIUM HOVER EFFECT
+========================================= */
+
+.routeList .routeItem:hover {
+    background: linear-gradient(
+        115deg,
+        #09182f,
+        #10264d 45%,
+        #204a87
+    );
+
+    border-color: #204a87;
+    border-left-color: #ffc107;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(16, 38, 77, 0.20);
+}
+
+.routeList .routeItem:hover .routeTitle {
+    color: #ffffff;
+}
+
+.routeList .routeItem:hover .routeArrow {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+
+    transform: translateX(3px);
+}
+
+.routeList .routeItem:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .routeList {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .routeList .routeItem {
+        gap: 12px;
+        padding: 11px 12px 14px;
+    }
+
+    .routeList .routeThumb {
+        width: 95px;
+        height: 70px;
+        flex-basis: 95px;
+    }
+
+    .routeList .routeTitle {
+        font-size: 15px;
+    }
+
+    .routeList .routeArrow {
+        width: 33px;
+        height: 33px;
+        flex-basis: 33px;
+
+        font-size: 24px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .routeList {
+        padding: 10px;
+        margin: 18px 0;
+        gap: 10px;
+
+        border-radius: 10px;
+    }
+
+    .routeList .routeItem {
+        min-height: 80px;
+        gap: 10px;
+
+        padding: 10px 9px 13px;
+
+        border-left-width: 4px;
+        border-radius: 8px;
+    }
+
+    .routeList .routeThumb {
+        width: 80px;
+        height: 62px;
+        flex-basis: 80px;
+
+        border-width: 2px;
+        border-radius: 7px;
+    }
+
+    .routeList .routeMeta {
+        gap: 7px;
+    }
+
+    .routeList .routeTitle {
+        font-size: 14px;
+        font-weight: 750;
+        line-height: 1.5;
+    }
+
+    .routeList .routeUnderline {
+        width: 35px;
+        height: 3px;
+    }
+
+    .routeList .routeArrow {
+        width: 27px;
+        height: 27px;
+        flex-basis: 27px;
+
+        font-size: 21px;
+    }
+
+    .routeList .routeItem:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .routeList {
+        padding: 8px;
+    }
+
+    .routeList .routeItem {
+        gap: 8px;
+        padding: 9px 8px 12px;
+    }
+
+    .routeList .routeThumb {
+        width: 65px;
+        height: 55px;
+        flex-basis: 65px;
+    }
+
+    .routeList .routeTitle {
+        font-size: 13px;
+    }
+
+    .routeList .routeArrow {
+        width: 23px;
+        height: 23px;
+        flex-basis: 23px;
+
+        font-size: 18px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .routeList .routeItem,
+    .routeList .routeThumb img,
+    .routeList .routeArrow,
+    .routeList .routeTitle,
+    .routeList .routeUnderline {
+        transition: none;
+    }
+
+    .routeList .routeItem:hover,
+    .routeList .routeItem:hover .routeThumb img,
+    .routeList .routeItem:hover .routeArrow {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NATIONAL TRAVELS - CONTACT INFORMATION
+========================================= */
+
+.pc-contact {
+    --pc-navy: #10264d;
+    --pc-dark: #09182f;
+    --pc-blue: #204a87;
+    --pc-orange: #f26522;
+    --pc-yellow: #ffc107;
+
+    position: relative;
+
+    width: 100%;
+    padding: 18px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        145deg,
+        #e3ecfa,
+        #ffffff 50%,
+        #fff0d5
+    );
+
+    border: 1px solid #c9d8ed;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 25px rgba(16, 38, 77, 0.09);
+}
+
+.pc-contact,
+.pc-contact * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CONTACT SECTION TITLE
+========================================= */
+
+.pc-contact .pc-title {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    margin: 0 0 18px;
+    padding: 19px 18px 28px;
+
+    background: linear-gradient(
+        120deg,
+        #09182f,
+        #10264d 50%,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border-left: 5px solid #f26522;
+    border-bottom: 4px solid #ffc107;
+    border-radius: 10px;
+
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.5;
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.15);
+}
+
+.pc-contact .pc-title::before {
+    position: absolute;
+    top: -75px;
+    right: -40px;
+    z-index: -1;
+
+    width: 180px;
+    height: 180px;
+
+    content: "";
+
+    border: 25px solid rgba(255, 193, 7, 0.13);
+    border-radius: 50%;
+}
+
+.pc-contact .pc-title::after {
+    position: absolute;
+    bottom: 11px;
+    left: 18px;
+
+    width: 85px;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border-radius: 20px;
+}
+
+/* =========================================
+   VERTICAL CONTACT GRID
+========================================= */
+
+.pc-contact .pc-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+
+    width: 100%;
+}
+
+/* =========================================
+   COMMON CONTACT TILE
+========================================= */
+
+.pc-contact .pc-tile {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+    min-width: 0;
+    padding: 21px 18px 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(16, 38, 77, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* DECORATIVE CURVE */
+
+.pc-contact .pc-tile::before {
+    position: absolute;
+    top: -65px;
+    right: -55px;
+    z-index: -1;
+
+    width: 180px;
+    height: 180px;
+
+    content: "";
+
+    border: 22px solid currentColor;
+    border-radius: 50%;
+
+    opacity: 0.06;
+    pointer-events: none;
+}
+
+/* LOGO COLOUR BOTTOM STRIP */
+
+.pc-contact .pc-tile::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 50%,
+        #f26522 50%,
+        #f26522 82%,
+        #ffc107 82%,
+        #ffc107 100%
+    );
+}
+
+/* =========================================
+   PHONE TILE - PREMIUM NAVY BLUE
+========================================= */
+
+.pc-contact .pc-phone-tile {
+    --tile-heading: #ffffff;
+    --tile-icon-bg: #ffc107;
+    --tile-icon-color: #10264d;
+
+    background: linear-gradient(
+        135deg,
+        #09182f,
+        #10264d 45%,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border: 1px solid #204a87;
+    border-left: 5px solid #ffc107;
+}
+
+/* =========================================
+   EMAIL TILE - RICH ORANGE
+========================================= */
+
+.pc-contact .pc-email-tile {
+    --tile-heading: #a93e0c;
+    --tile-icon-bg: #b9430b;
+    --tile-icon-color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #ffdfc9,
+        #fff5ec
+    );
+
+    color: #a93e0c;
+
+    border: 1px solid #f4bd96;
+    border-left: 5px solid #f26522;
+}
+
+/* =========================================
+   ADDRESS TILE - GOLDEN YELLOW
+========================================= */
+
+.pc-contact .pc-address-tile {
+    --tile-heading: #10264d;
+    --tile-icon-bg: #10264d;
+    --tile-icon-color: #ffc107;
+
+    background: linear-gradient(
+        135deg,
+        #ffedb0,
+        #fff9e7
+    );
+
+    color: #10264d;
+
+    border: 1px solid #e9cc73;
+    border-left: 5px solid #ffc107;
+}
+
+/* =========================================
+   TILE HEADER
+========================================= */
+
+.pc-contact .pc-tile-head {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    margin: 0 0 18px;
+    padding: 0;
+
+    background: transparent;
+
+    color: var(--tile-heading);
+
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.pc-contact .pc-tile-head span {
+    flex: 1;
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   TILE HEADER ICON
+========================================= */
+
+.pc-contact .pc-tile-head i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 47px;
+    height: 47px;
+    flex: 0 0 47px;
+
+    background: var(--tile-icon-bg);
+    color: var(--tile-icon-color);
+
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 11px;
+
+    font-size: 20px;
+
+    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+/* =========================================
+   PHONE NUMBER
+========================================= */
+
+.pc-contact .pc-list {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    margin: 0 0 15px;
+}
+
+.pc-contact .pc-call {
+    display: block;
+
+    width: 100%;
+    padding: 13px 12px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    border-radius: 8px;
+
+    font-size: clamp(18px, 2.2vw, 25px);
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+
+    text-align: center;
+    text-decoration: none !important;
+    overflow-wrap: anywhere;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.pc-contact .pc-call:hover {
+    background: rgba(255, 193, 7, 0.15);
+    color: #ffc107;
+}
+
+/* =========================================
+   CONTACT BUTTONS
+========================================= */
+
+.pc-contact .pc-cta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+
+    width: 100%;
+    margin-top: 4px;
+}
+
+.pc-contact .pc-whats,
+.pc-contact .pc-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-width: 0;
+    min-height: 45px;
+    padding: 12px 8px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.5;
+
+    text-align: center;
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* WHATSAPP BUTTON */
+
+.pc-contact .pc-whats {
+    background: linear-gradient(
+        135deg,
+        #ffdc62,
+        #ffc107
+    );
+
+    color: #10264d;
+
+    border-color: #ffc107;
+
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.18);
+}
+
+.pc-contact .pc-whats i {
+    font-size: 18px;
+}
+
+.pc-contact .pc-whats:hover {
+    background: #ffffff;
+    color: #10264d;
+
+    transform: translateY(-2px);
+}
+
+/* CALL NOW BUTTON */
+
+.pc-contact .pc-primary {
+    background: linear-gradient(
+        135deg,
+        #c74a10,
+        #a93e0c
+    );
+
+    color: #ffffff;
+
+    border-color: #f26522;
+
+    box-shadow: 0 4px 12px rgba(242, 101, 34, 0.20);
+}
+
+.pc-contact .pc-primary i {
+    font-size: 14px;
+}
+
+.pc-contact .pc-primary:hover {
+    background: #ffc107;
+    color: #10264d;
+
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   EMAIL ADDRESS
+========================================= */
+
+.pc-contact .pc-email {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+    padding: 13px 12px;
+
+    background: rgba(255, 255, 255, 0.65);
+
+    color: #10264d;
+
+    border: 1px solid #f4bd96;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.8;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.pc-contact .pc-email:hover {
+    background: #10264d;
+    color: #ffffff;
+}
+
+/* =========================================
+   OFFICE ADDRESS
+========================================= */
+
+.pc-contact .pc-address {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 15px 13px;
+
+    background: rgba(255, 255, 255, 0.55);
+
+    color: #34465e;
+
+    border: 1px solid #e9cc73;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.9;
+
+    overflow-wrap: anywhere;
+}
+
+.pc-contact .pc-address strong {
+    display: inline-block;
+
+    margin-bottom: 6px;
+
+    color: #10264d;
+
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+/* =========================================
+   HOVER AND FOCUS EFFECTS
+========================================= */
+
+.pc-contact .pc-tile:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(16, 38, 77, 0.15);
+}
+
+.pc-contact .pc-tile:hover .pc-tile-head i {
+    transform: rotate(-5deg) scale(1.05);
+}
+
+.pc-contact a:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .pc-contact {
+        padding: 15px;
+    }
+
+    .pc-contact .pc-title {
+        font-size: 20px;
+    }
+
+    .pc-contact .pc-tile {
+        padding: 18px 15px 22px;
+    }
+
+    .pc-contact .pc-tile-head {
+        font-size: 17px;
+        gap: 11px;
+    }
+
+    .pc-contact .pc-tile-head i {
+        width: 43px;
+        height: 43px;
+        flex-basis: 43px;
+
+        font-size: 18px;
+    }
+
+    .pc-contact .pc-email,
+    .pc-contact .pc-address {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .pc-contact {
+        padding: 11px;
+        margin: 20px 0;
+
+        border-radius: 11px;
+    }
+
+    .pc-contact .pc-title {
+        margin-bottom: 14px;
+        padding: 15px 13px 25px;
+
+        font-size: 19px;
+
+        border-left-width: 4px;
+        border-radius: 8px;
+    }
+
+    .pc-contact .pc-title::after {
+        left: 13px;
+        bottom: 10px;
+
+        width: 65px;
+        height: 3px;
+    }
+
+    .pc-contact .pc-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .pc-contact .pc-tile {
+        padding: 17px 12px 21px;
+
+        border-left-width: 4px;
+        border-radius: 9px;
+    }
+
+    .pc-contact .pc-tile-head {
+        margin-bottom: 14px;
+
+        font-size: 16px;
+        gap: 10px;
+    }
+
+    .pc-contact .pc-tile-head i {
+        width: 38px;
+        height: 38px;
+        flex-basis: 38px;
+
+        font-size: 16px;
+        border-radius: 8px;
+    }
+
+    .pc-contact .pc-call {
+        padding: 11px 9px;
+
+        font-size: 21px;
+    }
+
+    .pc-contact .pc-cta {
+        gap: 8px;
+    }
+
+    .pc-contact .pc-whats,
+    .pc-contact .pc-primary {
+        min-height: 44px;
+        padding: 10px 7px;
+
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .pc-contact .pc-email {
+        padding: 11px 9px;
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .pc-contact .pc-address {
+        padding: 12px 10px;
+
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .pc-contact .pc-address strong {
+        font-size: 17px;
+    }
+
+    .pc-contact .pc-tile:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE / NARROW SIDEBAR
+========================================= */
+
+@media (max-width: 360px) {
+
+    .pc-contact {
+        padding: 8px;
+    }
+
+    .pc-contact .pc-tile {
+        padding: 14px 10px 18px;
+    }
+
+    .pc-contact .pc-call {
+        font-size: 18px;
+    }
+
+    .pc-contact .pc-cta {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pc-contact .pc-email {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pc-contact .pc-tile,
+    .pc-contact .pc-tile-head i,
+    .pc-contact .pc-call,
+    .pc-contact .pc-email,
+    .pc-contact .pc-whats,
+    .pc-contact .pc-primary {
+        transition: none;
+    }
+
+    .pc-contact .pc-tile:hover,
+    .pc-contact .pc-tile:hover .pc-tile-head i,
+    .pc-contact .pc-whats:hover,
+    .pc-contact .pc-primary:hover {
+        transform: none;
+    }
 }

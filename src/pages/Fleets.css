@@ -1,0 +1,723 @@
+/* ==========================================
+   NATIONAL TRAVELS - PREMIUM FLEET SECTION
+========================================== */
+
+.nt-fleets-section {
+    --nt-navy: #10264d;
+    --nt-dark: #091a35;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-orange-dark: #b9470c;
+    --nt-yellow: #ffc107;
+    --nt-white: #ffffff;
+    --nt-text: #59697e;
+
+    position: relative;
+    isolation: isolate;
+    padding: 15px 0;
+
+    background:
+        radial-gradient(
+            circle at 0% 0%,
+            rgba(32, 74, 135, 0.09),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(242, 101, 34, 0.08),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #f0f5fc,
+            #ffffff,
+            #fff8ed
+        );
+}
+
+.nt-fleets-section *,
+.nt-fleets-section *::before,
+.nt-fleets-section *::after {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.nt-fleets-heading {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.nt-fleets-subtitle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 8px 17px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        120deg,
+        #fff0d4,
+        #ffe3a5
+    );
+
+    color: var(--nt-orange-dark);
+    border: 1px solid #efd095;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.nt-fleets-subtitle i {
+    font-size: 16px;
+}
+
+.nt-fleets-heading h2 {
+    margin: 0 0 15px;
+
+    color: var(--nt-navy);
+    font-family: inherit;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.nt-fleets-heading h2 span {
+    color: var(--nt-orange);
+}
+
+.nt-fleets-heading-line {
+    width: 100px;
+    height: 5px;
+    margin: 0 auto 18px;
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #204a87 40%,
+        #f26522 40%,
+        #ffc107 100%
+    );
+
+    border-radius: 20px;
+}
+
+.nt-fleets-heading p {
+    margin: 0;
+
+    color: var(--nt-text);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* ==========================================
+   FLEET CARD
+========================================== */
+
+.nt-fleet-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5f1;
+    border-top: 5px solid var(--nt-navy);
+    border-radius: 17px;
+
+    box-shadow:
+        0 8px 25px rgba(16, 38, 77, 0.07),
+        0 2px 5px rgba(16, 38, 77, 0.03);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.nt-fleets-section .row > div:nth-child(even)
+.nt-fleet-card {
+    border-top-color: var(--nt-orange);
+}
+
+/* ==========================================
+   CARD TOP SECTION
+========================================== */
+
+.nt-fleet-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 18px 18px 0;
+}
+
+.nt-fleet-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 12px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border-radius: 6px;
+
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.4px;
+}
+
+.nt-fleet-category i {
+    color: #ffd76a;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.nt-fleet-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    min-width: 36px;
+    height: 36px;
+
+    background: #fff0df;
+    color: var(--nt-orange-dark);
+
+    border: 1px solid #f4d4b5;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* ==========================================
+   VEHICLE IMAGE
+========================================== */
+
+.nt-fleet-image {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 235px;
+    padding: 15px 18px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+}
+
+.nt-fleet-image img {
+    display: block;
+
+    width: 100%;
+    max-width: 380px;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    margin: 0 auto;
+
+    transition: transform 0.4s ease;
+}
+
+/* ==========================================
+   FLEET CONTENT
+========================================== */
+
+.nt-fleet-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    min-width: 0;
+    padding: 5px 20px 20px;
+}
+
+.nt-fleet-title {
+    margin-bottom: 13px;
+}
+
+.nt-fleet-title h3 {
+    margin: 0 0 10px;
+
+    color: var(--nt-navy);
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.nt-fleet-title-line {
+    display: block;
+
+    width: 65px;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522,
+        #ffc107
+    );
+
+    border-radius: 10px;
+}
+
+.nt-fleet-description {
+    flex: 1;
+
+    margin: 0 0 20px;
+
+    color: var(--nt-text);
+    font-size: 14px;
+    line-height: 1.8;
+
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   VEHICLE FEATURES
+========================================== */
+
+.nt-fleet-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.nt-fleet-feature {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-width: 0;
+    min-height: 72px;
+
+    padding: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #f4f8ff,
+        #eaf1fc
+    );
+
+    border: 1px solid #dce7f5;
+    border-radius: 9px;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.nt-fleet-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 34px;
+
+    width: 34px;
+    height: 34px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    line-height: 1;
+}
+
+.nt-fleet-feature:nth-child(2),
+.nt-fleet-feature:nth-child(3) {
+    background: linear-gradient(
+        135deg,
+        #fffaf2,
+        #fff0dc
+    );
+
+    border-color: #f1dfc6;
+}
+
+.nt-fleet-feature:nth-child(2) .nt-fleet-icon,
+.nt-fleet-feature:nth-child(3) .nt-fleet-icon {
+    background: linear-gradient(
+        135deg,
+        #f26522,
+        #ffb443
+    );
+
+    color: #10264d;
+}
+
+.nt-fleet-feature-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-fleet-feature-text small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.nt-fleet-feature-text strong {
+    display: block;
+
+    color: var(--nt-navy);
+    font-size: 12px;
+    font-weight: 750;
+    line-height: 1.5;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   SERVICE INFORMATION
+========================================== */
+
+.nt-fleet-service {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    width: 100%;
+    padding: 12px 8px;
+
+    background: linear-gradient(
+        120deg,
+        #fff7e4,
+        #ffeac3
+    );
+
+    border: 1px solid #efd7a8;
+    border-radius: 8px;
+
+    color: #91400c;
+
+    font-size: 12px;
+    font-weight: 750;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.nt-fleet-service i {
+    color: var(--nt-orange-dark);
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   CARD FOOTER
+========================================== */
+
+.nt-fleet-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 15px 18px;
+
+    background: linear-gradient(
+        120deg,
+        #091a35,
+        #10264d,
+        #204a87
+    );
+
+    border-top: 3px solid var(--nt-orange);
+}
+
+.nt-fleet-footer span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.nt-fleet-footer i {
+    color: #ffd76a;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) {
+
+    .nt-fleet-card:hover {
+        transform: translateY(-7px);
+
+        border-color: var(--nt-orange);
+
+        box-shadow:
+            0 18px 40px rgba(16, 38, 77, 0.13),
+            0 5px 12px rgba(242, 101, 34, 0.06);
+    }
+
+    .nt-fleet-card:hover .nt-fleet-image img {
+        transform: scale(1.05);
+    }
+
+    .nt-fleet-feature:hover {
+        border-color: #b9cce6;
+        background: #e5eefb;
+    }
+}
+
+/* ==========================================
+   DESKTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1199px) {
+
+    .nt-fleet-image {
+        height: 210px;
+    }
+
+    .nt-fleet-content {
+        padding: 5px 15px 17px;
+    }
+
+    .nt-fleet-title h3 {
+        font-size: 22px;
+    }
+
+    .nt-fleet-features {
+        gap: 8px;
+    }
+
+    .nt-fleet-feature {
+        padding: 9px 7px;
+        gap: 7px;
+    }
+
+    .nt-fleet-icon {
+        flex-basis: 30px;
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .nt-fleet-feature-text strong {
+        font-size: 11px;
+    }
+
+    .nt-fleet-footer {
+        padding: 13px;
+    }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+    .nt-fleets-section {
+        padding: 45px 0;
+    }
+
+    .nt-fleets-heading {
+        margin-bottom: 30px;
+    }
+
+    .nt-fleet-image {
+        height: 230px;
+    }
+
+    .nt-fleet-content {
+        padding: 5px 20px 20px;
+    }
+
+    .nt-fleet-feature {
+        padding: 11px 9px;
+    }
+
+    .nt-fleet-feature-text strong {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .nt-fleets-section {
+        padding: 35px 0;
+    }
+
+    .nt-fleets-heading {
+        margin-bottom: 25px;
+    }
+
+    .nt-fleets-subtitle {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+        padding: 7px 13px;
+    }
+
+    .nt-fleets-heading h2 {
+        font-size: 30px;
+    }
+
+    .nt-fleets-heading p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .nt-fleet-card {
+        border-radius: 13px;
+    }
+
+    .nt-fleet-top {
+        padding: 15px 15px 0;
+    }
+
+    .nt-fleet-image {
+        height: 230px;
+        padding: 10px 15px;
+    }
+
+    .nt-fleet-content {
+        padding: 5px 16px 17px;
+    }
+
+    .nt-fleet-title h3 {
+        font-size: 23px;
+    }
+
+    .nt-fleet-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .nt-fleet-feature {
+        min-height: 65px;
+        padding: 10px 8px;
+    }
+
+    .nt-fleet-feature-text strong {
+        font-size: 12px;
+    }
+
+    .nt-fleet-footer {
+        padding: 14px 15px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 375px) {
+
+    .nt-fleets-heading h2 {
+        font-size: 26px;
+    }
+
+    .nt-fleet-image {
+        height: 195px;
+    }
+
+    .nt-fleet-content {
+        padding: 5px 13px 15px;
+    }
+
+    .nt-fleet-features {
+        gap: 7px;
+    }
+
+    .nt-fleet-feature {
+        gap: 6px;
+        padding: 8px 6px;
+    }
+
+    .nt-fleet-icon {
+        flex-basis: 28px;
+        width: 28px;
+        height: 28px;
+    }
+
+    .nt-fleet-feature-text strong {
+        font-size: 11px;
+    }
+
+    .nt-fleet-footer span {
+        font-size: 10px;
+    }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-fleet-card,
+    .nt-fleet-image img,
+    .nt-fleet-feature {
+        transition: none;
+    }
+
+    .nt-fleet-card:hover,
+    .nt-fleet-card:hover .nt-fleet-image img {
+        transform: none;
+    }
+}
