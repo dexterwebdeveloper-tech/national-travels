@@ -3,11 +3,11 @@ import { createPortal } from "react-dom";
 import "./Gallery.css";
 
 const galleryImages = [
-  {
-    id: 1,
-    image: "/images/fleet/Swift-Dzire.jpg",
-    title: "Maruti Suzuki Swift Dzire",
-  },
+  // {
+  //   id: 1,
+  //   image: "/images/fleet/Swift-Dzire.jpg",
+  //   title: "Maruti Suzuki Swift Dzire",
+  // },
   {
     id: 2,
     image: "/images/fleet/Maruti-Ertiga.jpg",
@@ -38,16 +38,16 @@ const galleryImages = [
     image: "/images/fleet/Innova-Hycross.jpg",
     title: "Toyota Innova Hycross",
   },
-  {
-    id: 8,
-    image: "/images/fleet/Tempo-Traveller.jpg",
-    title: "Tempo Traveller",
-  },
-  {
-    id: 9,
-    image: "/images/fleet/Mini-Bus.jpg",
-    title: "Mini Bus",
-  },
+  // {
+  //   id: 8,
+  //   image: "/images/fleet/Tempo-Traveller.jpg",
+  //   title: "Tempo Traveller",
+  // },
+  // {
+  //   id: 9,
+  //   image: "/images/fleet/Mini-Bus.jpg",
+  //   title: "Mini Bus",
+  // },
 ];
 
 export default function Gallery() {

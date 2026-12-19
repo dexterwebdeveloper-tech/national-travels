@@ -5,21 +5,21 @@ const LatestBlogs = () => {
   const blogs = [
     {
       id: 1,
-      image: "/images/keyword/1.jpg",
+      image: "/images/keyword/16.jpg",
       category: "Outstation Cab Service",
-      title: "Goa to Pune Cabs",
+      title: "Goa to Pune Private Cab",
       pickup: "Goa",
       destination: "Pune",
-      link: "/goa-to-pune-cabs",
+      link: "/goa-to-pune-private-cab",
       delay: "100",
       description:
         "Travel comfortably from Goa to Pune with National Travels. Enjoy flexible pickup locations, professional chauffeurs, premium vehicles, and convenient one-way or round-trip cab packages for your return journey.",
     },
     {
       id: 2,
-      image: "/images/keyword/48.jpg",
+      image: "/images/keyword/74.jpg",
       category: "Holiday Travel",
-      title: "Pune to Goa Cab",
+      title: "Pune to Goa Taxi Fare One Way",
       pickup: "Pune",
       destination: "Goa",
       link: "/pune-to-goa-cab",

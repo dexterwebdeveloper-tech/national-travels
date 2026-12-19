@@ -4,8 +4,8 @@ import { footerRoutes } from "./footerRoutes";
 import "./Footer.css";
 
 const categories = ["All Services", "Goa to Pune", "Pune to Goa", "Pune & Outstation", "Vehicle Rentals", "Local Pickup", "Darshan & Tours"];
-const areas = ["Pune", "Pimpri-Chinchwad", "Kalewadi", "Hinjewadi", "Kharadi", "Hadapsar", "Kothrud", "Baner", "Wakad", "Chinchwad", "Viman Nagar", "Wagholi", "Kalyani Nagar", "Mundhwa", "Pune Airport", "Aundh", "Koregaon Park", "Magarpatta", "Bavdhan", "Pimple Saudagar", "Tingre Nagar"];
-const areaPaths = { "Pimpri-Chinchwad": "/cab-service-in-pimpri-chinchwad", Hinjewadi: "/hinjewadi-cab-service", Kharadi: "/cab-service-in-kharadi", Wagholi: "/cab-service-in-wagholi", Mundhwa: "/cab-service-in-mundhwa", "Kalyani Nagar": "/cab-service-in-kalyani-nagar", Kothrud: "/cab-service-in-kothrud", "Pune Airport": "/pune-airport-cab", Pune: "/taxi-service-in-pune" };
+const areas = ["Pune", "Goa",  "Panjim", "Pimpri-Chinchwad", "Kalewadi", "Hinjewadi", "Kharadi", "Hadapsar", "Kothrud", "Baner", "Wakad", "Chinchwad", "Viman Nagar", "Wagholi", "Kalyani Nagar", "Mundhwa", "Pune Airport", "Aundh", "Koregaon Park", "Magarpatta", "Bavdhan", "Pimple Saudagar", "Tingre Nagar"];
+const areaPaths = {"Goa": "/pune-to-goa-cab", "Pimpri-Chinchwad": "/cab-service-in-pimpri-chinchwad", Hinjewadi: "/hinjewadi-cab-service", Kharadi: "/cab-service-in-kharadi", Wagholi: "/cab-service-in-wagholi", Mundhwa: "/cab-service-in-mundhwa", "Kalyani Nagar": "/cab-service-in-kalyani-nagar", Kothrud: "/cab-service-in-kothrud", "Pune Airport": "/pune-airport-cab", Pune: "/taxi-service-in-pune" };
 const address = "Sr. No. 68/1/1, Sai Vishnu Park, Sapt Sange Colony Road, Tapkir Nagar, Kalewadi, Pimpri-Chinchwad, Pune, Maharashtra, India - 411017";
 const mapQuery = encodeURIComponent("National Travels, " + address);
 const whatsapp = "https://wa.me/918177916099?text=" + encodeURIComponent("Hello National Travels, I would like to enquire about a cab booking.");

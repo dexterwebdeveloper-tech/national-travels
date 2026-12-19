@@ -1685,7 +1685,7 @@ i::before {
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
-	background-color: var(--main-color);
+	background-color: #F26126;
 }
 
 .sisf-sis-e-service-list {

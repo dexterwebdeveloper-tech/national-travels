@@ -1,0 +1,1046 @@
+/* =========================================
+   NATIONAL TRAVELS - WHAT WE DO
+========================================= */
+
+.nt-wwd-section {
+    --nt-navy: #10264d;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+    --nt-white: #ffffff;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 15px 0;
+
+    background: linear-gradient(
+        125deg,
+        #edf3fc 0%,
+        #ffffff 50%,
+        #fff5df 100%
+    );
+}
+
+.nt-wwd-section *,
+.nt-wwd-section *::before,
+.nt-wwd-section *::after {
+    box-sizing: border-box;
+}
+
+.nt-wwd-section::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -200px;
+    left: -200px;
+
+    width: 450px;
+    height: 450px;
+
+    border: 60px solid rgba(32, 74, 135, 0.035);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.nt-wwd-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: -200px;
+    right: -150px;
+
+    width: 400px;
+    height: 400px;
+
+    border: 50px solid rgba(242, 101, 34, 0.045);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.nt-wwd-heading {
+    margin-bottom: 28px;
+}
+
+.nt-wwd-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-bottom: 17px;
+    padding: 8px 15px;
+
+    background: #fff0df;
+    color: #a9430c;
+
+    border: 1px solid #f2d4b9;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.nt-wwd-subtitle i {
+    font-size: 15px;
+}
+
+.nt-wwd-heading h2 {
+    margin: 0 0 18px;
+
+    color: #10264d;
+
+    font-size: clamp(30px, 3.4vw, 46px);
+    font-weight: 800;
+    line-height: 1.22;
+}
+
+.nt-wwd-heading h2 span {
+    color: #b9430b;
+}
+
+.nt-wwd-heading p {
+    margin: 18px 0 0;
+
+    color: #46566c;
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   LOGO COLOR HEADING LINE
+========================================= */
+
+.nt-wwd-heading-line {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    width: 110px;
+}
+
+.nt-wwd-heading-line span {
+    height: 4px;
+    border-radius: 10px;
+}
+
+.nt-wwd-heading-line span:nth-child(1) {
+    width: 50px;
+    background: #10264d;
+}
+
+.nt-wwd-heading-line span:nth-child(2) {
+    width: 35px;
+    background: #f26522;
+}
+
+.nt-wwd-heading-line span:nth-child(3) {
+    width: 20px;
+    background: #ffc107;
+}
+
+/* =========================================
+   INDIVIDUAL COLOR THEMES
+========================================= */
+
+.nt-wwd-blue {
+    --card-primary: #204a87;
+    --card-dark: #10264d;
+    --card-light: #e9f0fc;
+    --card-border: #d5e1f2;
+    --card-accent: #204a87;
+}
+
+.nt-wwd-orange {
+    --card-primary: #b9430b;
+    --card-dark: #963306;
+    --card-light: #fff0e5;
+    --card-border: #f3d4bf;
+    --card-accent: #f26522;
+}
+
+.nt-wwd-yellow {
+    --card-primary: #10264d;
+    --card-dark: #10264d;
+    --card-light: #fff5ce;
+    --card-border: #f0dfa1;
+    --card-accent: #ffc107;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.nt-wwd-card {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    padding: 23px 20px 20px;
+
+    background: linear-gradient(
+        145deg,
+        var(--card-light),
+        #ffffff 65%
+    );
+
+    border: 1px solid var(--card-border);
+    border-top: 5px solid var(--card-accent);
+    border-radius: 15px;
+
+    box-shadow: 0 7px 25px rgba(16, 38, 77, 0.07);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.nt-wwd-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 14px 35px rgba(16, 38, 77, 0.14);
+}
+
+.nt-wwd-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   FEATURE ICON
+========================================= */
+
+.nt-wwd-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 65px;
+    height: 65px;
+    padding: 15px;
+
+    background: linear-gradient(
+        135deg,
+        var(--card-primary),
+        var(--card-dark)
+    );
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.14);
+
+    transition: transform 0.3s ease;
+}
+
+.nt-wwd-card-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    filter: brightness(0) invert(1);
+}
+
+.nt-wwd-card:hover .nt-wwd-card-icon {
+    transform: rotate(-5deg);
+}
+
+.nt-wwd-card-number {
+    color: var(--card-primary);
+    opacity: 0.13;
+
+    font-size: 55px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+/* =========================================
+   FEATURE CARD CONTENT
+========================================= */
+
+.nt-wwd-card-content {
+    flex: 1;
+}
+
+.nt-wwd-card-content h3 {
+    margin: 0 0 12px;
+
+    color: #10264d;
+
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.nt-wwd-card-line {
+    width: 45px;
+    height: 3px;
+    margin-bottom: 13px;
+
+    background: var(--card-accent);
+    border-radius: 5px;
+}
+
+.nt-wwd-card-content p {
+    margin: 0 0 20px;
+
+    color: #46566c;
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   FEATURE CARD LINKS
+========================================= */
+
+.nt-wwd-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding-top: 15px;
+
+    color: var(--card-primary) !important;
+
+    border-top: 1px dashed var(--card-border);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+}
+
+.nt-wwd-card-link span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    background: var(--card-light);
+    color: var(--card-primary);
+
+    border-radius: 8px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.nt-wwd-card-link:hover span {
+    background: var(--card-primary);
+    color: #ffffff;
+}
+
+/* =========================================
+   MAIN BUTTONS
+========================================= */
+
+.nt-wwd-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.nt-wwd-primary-btn,
+.nt-wwd-book-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    min-height: 50px;
+    padding: 13px 20px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.nt-wwd-primary-btn {
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff !important;
+
+    box-shadow: 0 5px 15px rgba(16, 38, 77, 0.18);
+}
+
+.nt-wwd-primary-btn i {
+    color: #ffc107;
+}
+
+.nt-wwd-book-btn {
+    background: #ffc107;
+    color: #10264d !important;
+
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.22);
+}
+
+.nt-wwd-book-btn i {
+    font-size: 20px;
+}
+
+.nt-wwd-primary-btn:hover,
+.nt-wwd-book-btn:hover {
+    background: #b9430b;
+    color: #ffffff !important;
+
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   RIGHT IMAGE CARD
+========================================= */
+
+.nt-wwd-image-card {
+    position: relative;
+    overflow: hidden;
+
+    background: #10264d;
+
+    border: 1px solid #d5e1f2;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(16, 38, 77, 0.18);
+}
+
+.nt-wwd-image-wrapper {
+    position: relative;
+    overflow: hidden;
+
+    background: #ffffff;
+}
+
+.nt-wwd-main-image {
+    display: block;
+
+    width: 100%;
+    height: 380px;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.nt-wwd-image-card:hover .nt-wwd-main-image {
+    transform: scale(1.035);
+}
+
+/* =========================================
+   IMAGE BADGE
+========================================= */
+
+.nt-wwd-image-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    max-width: calc(100% - 32px);
+    padding: 11px 15px;
+
+    background: #ffffff;
+
+    border-left: 4px solid #f26522;
+    border-radius: 9px;
+
+    box-shadow: 0 5px 20px rgba(16, 38, 77, 0.18);
+}
+
+.nt-wwd-image-badge > i {
+    color: #204a87;
+    font-size: 25px;
+}
+
+.nt-wwd-image-badge strong {
+    display: block;
+
+    color: #10264d;
+
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.nt-wwd-image-badge small {
+    display: block;
+
+    color: #b9430b;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* =========================================
+   GOA - PUNE ROUTE BOX
+========================================= */
+
+.nt-wwd-route-box {
+    position: relative;
+
+    padding: 24px 20px;
+
+    background: linear-gradient(
+        125deg,
+        #10264d,
+        #204a87
+    );
+
+    border-top: 4px solid #ffc107;
+
+    text-align: center;
+}
+
+.nt-wwd-route-label {
+    display: block;
+    margin-bottom: 20px;
+
+    color: #ffc107;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.nt-wwd-route-cities {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.nt-wwd-route-cities > a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    color: #ffffff !important;
+
+    text-decoration: none !important;
+}
+
+.nt-wwd-route-cities > a i {
+    color: #ffc107;
+    font-size: 27px;
+}
+
+.nt-wwd-route-cities strong {
+    color: #ffffff;
+
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.nt-wwd-route-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffc107;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+
+    font-size: 20px;
+}
+
+.nt-wwd-route-box p {
+    margin: 17px 0 20px;
+
+    color: #e3ebf9;
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   GOA - PUNE ROUTE LINKS
+========================================= */
+
+.nt-wwd-route-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.nt-wwd-route-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 44px;
+    padding: 10px;
+
+    background: #ffffff;
+    color: #10264d !important;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.nt-wwd-route-links a:last-child {
+    background: #ffc107;
+}
+
+.nt-wwd-route-links a:hover {
+    background: #b9430b;
+    color: #ffffff !important;
+}
+
+/* =========================================
+   LOGO COLOR STRIP
+========================================= */
+
+.nt-wwd-color-strip {
+    display: flex;
+    width: 100%;
+    height: 6px;
+}
+
+.nt-wwd-color-strip span:nth-child(1) {
+    width: 50%;
+    background: #204a87;
+}
+
+.nt-wwd-color-strip span:nth-child(2) {
+    width: 30%;
+    background: #f26522;
+}
+
+.nt-wwd-color-strip span:nth-child(3) {
+    width: 20%;
+    background: #ffc107;
+}
+
+/* =========================================
+   BOTTOM SERVICE SECTION
+========================================= */
+
+.nt-wwd-service-section {
+    margin-top: 35px;
+    padding-top: 30px;
+
+    border-top: 1px dashed #cdd9eb;
+}
+
+.nt-wwd-service-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    height: 100%;
+    min-height: 100px;
+    padding: 18px 15px;
+
+    background: linear-gradient(
+        130deg,
+        var(--card-light),
+        #ffffff
+    );
+
+    border: 1px solid var(--card-border);
+    border-left: 5px solid var(--card-accent);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(16, 38, 77, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.nt-wwd-service-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(16, 38, 77, 0.12);
+}
+
+.nt-wwd-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    background: var(--card-primary);
+    color: #ffffff;
+
+    border-radius: 10px;
+
+    font-size: 21px;
+}
+
+.nt-wwd-yellow .nt-wwd-service-icon {
+    background: #ffc107;
+    color: #10264d;
+}
+
+.nt-wwd-service-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-wwd-service-content h4 {
+    margin: 0 0 6px;
+
+    color: #10264d;
+
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.nt-wwd-service-content p {
+    margin: 0;
+
+    color: #46566c;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.nt-wwd-service-check {
+    flex-shrink: 0;
+
+    color: var(--card-primary);
+
+    font-size: 14px;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.nt-wwd-section a:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .nt-wwd-card {
+        padding: 20px 15px;
+    }
+
+    .nt-wwd-card-content h3 {
+        font-size: 19px;
+    }
+
+    .nt-wwd-card-content p {
+        font-size: 13px;
+    }
+
+    .nt-wwd-main-image {
+        height: 350px;
+    }
+
+    .nt-wwd-service-card {
+        gap: 10px;
+        padding: 15px 12px;
+    }
+
+    .nt-wwd-service-content h4 {
+        font-size: 14px;
+    }
+
+    .nt-wwd-service-check {
+        display: none;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .nt-wwd-section {
+        padding: 50px 0;
+    }
+
+    .nt-wwd-heading h2 {
+        font-size: 38px;
+    }
+
+    .nt-wwd-image-card {
+        max-width: 700px;
+        margin: 10px auto 0;
+    }
+
+    .nt-wwd-main-image {
+        height: 400px;
+    }
+
+    .nt-wwd-service-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nt-wwd-service-section {
+        margin-top: 25px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .nt-wwd-section {
+        padding: 35px 0;
+    }
+
+    .nt-wwd-heading {
+        margin-bottom: 22px;
+    }
+
+    .nt-wwd-subtitle {
+        padding: 7px 10px;
+
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .nt-wwd-heading h2 {
+        font-size: 29px;
+        line-height: 1.35;
+    }
+
+    .nt-wwd-heading p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .nt-wwd-card {
+        padding: 20px 17px;
+        border-radius: 12px;
+    }
+
+    .nt-wwd-card-top {
+        margin-bottom: 15px;
+    }
+
+    .nt-wwd-card-icon {
+        width: 55px;
+        height: 55px;
+        padding: 12px;
+    }
+
+    .nt-wwd-card-number {
+        font-size: 45px;
+    }
+
+    .nt-wwd-card-content h3 {
+        font-size: 20px;
+    }
+
+    .nt-wwd-card-content p {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .nt-wwd-buttons {
+        display: grid;
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .nt-wwd-primary-btn,
+    .nt-wwd-book-btn {
+        width: 100%;
+        min-height: 46px;
+        font-size: 13px;
+    }
+
+    .nt-wwd-image-card {
+        border-radius: 14px;
+    }
+
+    .nt-wwd-main-image {
+        height: 280px;
+    }
+
+    .nt-wwd-image-badge {
+        top: 12px;
+        left: 12px;
+
+        padding: 9px 11px;
+    }
+
+    .nt-wwd-image-badge > i {
+        font-size: 20px;
+    }
+
+    .nt-wwd-image-badge strong {
+        font-size: 11px;
+    }
+
+    .nt-wwd-image-badge small {
+        font-size: 9px;
+    }
+
+    .nt-wwd-route-box {
+        padding: 20px 13px;
+    }
+
+    .nt-wwd-route-label {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .nt-wwd-route-cities {
+        gap: 20px;
+    }
+
+    .nt-wwd-route-cities strong {
+        font-size: 28px;
+    }
+
+    .nt-wwd-route-cities > a i {
+        font-size: 23px;
+    }
+
+    .nt-wwd-route-arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+    .nt-wwd-route-box p {
+        font-size: 11px;
+    }
+
+    .nt-wwd-route-links {
+        gap: 8px;
+    }
+
+    .nt-wwd-route-links a {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .nt-wwd-service-section {
+        margin-top: 25px;
+        padding-top: 22px;
+    }
+
+    .nt-wwd-service-card {
+        flex-direction: row;
+        align-items: center;
+
+        min-height: 85px;
+        padding: 14px;
+    }
+
+    .nt-wwd-service-icon {
+        width: 44px;
+        height: 44px;
+
+        font-size: 18px;
+    }
+
+    .nt-wwd-service-content h4 {
+        font-size: 15px;
+    }
+
+    .nt-wwd-service-content p {
+        font-size: 12px;
+    }
+
+    .nt-wwd-service-check {
+        display: block;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .nt-wwd-heading h2 {
+        font-size: 26px;
+    }
+
+    .nt-wwd-main-image {
+        height: 240px;
+    }
+
+    .nt-wwd-route-links {
+        grid-template-columns: 1fr;
+    }
+
+    .nt-wwd-route-cities {
+        gap: 14px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-wwd-section *,
+    .nt-wwd-section *::before,
+    .nt-wwd-section *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

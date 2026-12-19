@@ -65,26 +65,26 @@ const vehicles = [
     description:
       "Travel in comfort with modern interiors, spacious seating, and convenient transportation for corporate meetings, family trips, and airport journeys.",
   },
-  {
-    id: 6,
-    name: "Mini Bus",
-    type: "Group Transportation",
-    image: "/images/fleet/Mini-Bus.jpg",
-    passengers: "Group Seating",
-    facility: "Group Travel",
-    description:
-      "An ideal transportation solution for corporate events, wedding functions, educational trips, group vacations, and customized sightseeing tours.",
-  },
-  {
-    id: 7,
-    name: "Maruti Suzuki Swift Dzire",
-    type: "Comfort Sedan",
-    image: "/images/fleet/Swift-Dzire.jpg",
-    passengers: "4 + Driver",
-    facility: "AC Cab",
-    description:
-      "Choose convenient and affordable sedan transportation for daily travel, airport pickup and drop, business meetings, and outstation journeys.",
-  },
+  // {
+  //   id: 6,
+  //   name: "Mini Bus",
+  //   type: "Group Transportation",
+  //   image: "/images/fleet/Mini-Bus.jpg",
+  //   passengers: "Group Seating",
+  //   facility: "Group Travel",
+  //   description:
+  //     "An ideal transportation solution for corporate events, wedding functions, educational trips, group vacations, and customized sightseeing tours.",
+  // },
+  // {
+  //   id: 7,
+  //   name: "Maruti Suzuki Swift Dzire",
+  //   type: "Comfort Sedan",
+  //   image: "/images/fleet/Swift-Dzire.jpg",
+  //   passengers: "4 + Driver",
+  //   facility: "AC Cab",
+  //   description:
+  //     "Choose convenient and affordable sedan transportation for daily travel, airport pickup and drop, business meetings, and outstation journeys.",
+  // },
   {
     id: 8,
     name: "Toyota Rumion",

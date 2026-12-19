@@ -2,18 +2,18 @@ import React from "react";
 import "./Fleets.css";
 
 const fleets = [
-  {
-    id: 1,
-    name: "Maruti Suzuki Swift Dzire",
-    image: "/images/fleet/Swift-Dzire.jpg",
-    category: "Comfort Sedan",
-    seats: "4+1 Seats",
-    luggage: "2 Bags",
-    ac: "Air Conditioned",
-    driver: "Professional Driver",
-    description:
-      "Book Maruti Suzuki Swift Dzire for affordable and comfortable cab journeys, ideal for local sightseeing, airport transfers, business meetings, Pune to Mumbai trips and economical outstation travel."
-  },
+  // {
+  //   id: 1,
+  //   name: "Maruti Suzuki Swift Dzire",
+  //   image: "/images/fleet/Swift-Dzire.jpg",
+  //   category: "Comfort Sedan",
+  //   seats: "4+1 Seats",
+  //   luggage: "2 Bags",
+  //   ac: "Air Conditioned",
+  //   driver: "Professional Driver",
+  //   description:
+  //     "Book Maruti Suzuki Swift Dzire for affordable and comfortable cab journeys, ideal for local sightseeing, airport transfers, business meetings, Pune to Mumbai trips and economical outstation travel."
+  // },
   {
     id: 2,
     name: "Maruti Ertiga",
@@ -86,30 +86,30 @@ const fleets = [
     description:
       "Travel in modern comfort with Toyota Innova Hycross, offering spacious interiors and a refined travel experience for corporate executives, family trips, premium airport transfers and Pan India cab journeys."
   },
-  {
-    id: 8,
-    name: "Tempo Traveller",
-    image: "/images/fleet/Tempo-Traveller.jpg",
-    category: "Premium Group Traveller",
-    seats: "12-26 Seats",
-    luggage: "Group Luggage",
-    ac: "Air Conditioned",
-    driver: "Professional Driver",
-    description:
-      "Book a spacious Tempo Traveller with National Travels for group outings, family vacations, corporate events, Ashtavinayak Darshan, Jyotirlinga tours, Pune to Goa trips and comfortable long-distance group transportation."
-  },
-  {
-    id: 9,
-    name: "Mini Bus",
-    image: "/images/fleet/Mini-Bus.jpg",
-    category: "Group Transportation",
-    seats: "25-32 Seats",
-    luggage: "Group Luggage",
-    ac: "Air Conditioned",
-    driver: "Professional Driver",
-    description:
-      "Choose Mini Bus rental from National Travels for large family tours, corporate outings, wedding transportation, school picnics, Konkan Darshan, religious group tours and customized outstation travel packages across India."
-  }
+  // {
+  //   id: 8,
+  //   name: "Tempo Traveller",
+  //   image: "/images/fleet/Tempo-Traveller.jpg",
+  //   category: "Premium Group Traveller",
+  //   seats: "12-26 Seats",
+  //   luggage: "Group Luggage",
+  //   ac: "Air Conditioned",
+  //   driver: "Professional Driver",
+  //   description:
+  //     "Book a spacious Tempo Traveller with National Travels for group outings, family vacations, corporate events, Ashtavinayak Darshan, Jyotirlinga tours, Pune to Goa trips and comfortable long-distance group transportation."
+  // },
+  // {
+  //   id: 9,
+  //   name: "Mini Bus",
+  //   image: "/images/fleet/Mini-Bus.jpg",
+  //   category: "Group Transportation",
+  //   seats: "25-32 Seats",
+  //   luggage: "Group Luggage",
+  //   ac: "Air Conditioned",
+  //   driver: "Professional Driver",
+  //   description:
+  //     "Choose Mini Bus rental from National Travels for large family tours, corporate outings, wedding transportation, school picnics, Konkan Darshan, religious group tours and customized outstation travel packages across India."
+  // }
 ];
 
 const Fleets = () => {

@@ -505,7 +505,7 @@ const Header = () => {
                       </a>
                     </li>
 
-                    <li>
+                    {/* <li>
                       <a
                         href={WHATSAPP_URL}
                         target="_blank"
@@ -515,7 +515,50 @@ const Header = () => {
                         <i className="fab fa-whatsapp me-2"></i>
                         WhatsApp Booking
                       </a>
-                    </li>
+                    </li> */}
+                                      <li className="d-flex gap-3">
+                    <a
+                      href="https://www.instagram.com/nationaltoursandtravel/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <i className="fab fa-instagram text-white"></i>
+                    </a>
+
+                    <a
+                      href="https://www.facebook.com/profile.php?id=61597623126821"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <i className="fab fa-facebook-f text-white"></i>
+                    </a>
+
+                    <a
+                      href="https://x.com/nationaltravel0"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <i className="fab fa-twitter text-white"></i>
+                    </a>
+
+                   
+
+<a
+  href="https://in.pinterest.com/nationaltoursandtravels5060/"
+  target="_blank"
+  rel="noreferrer"
+>
+   <i className="fab fa-pinterest-p text-white"></i>
+</a>
+
+                    <a
+  href="https://www.youtube.com/@NationalTourAndTravels"
+  target="_blank"
+  rel="noreferrer"
+>
+  <i className="fab fa-youtube text-white"></i>
+</a>
+                  </li>
 
                   </ul>
 
