@@ -376,16 +376,33 @@ const menuItems = [
     path: "/packages",
     icon: "fa-suitcase-rolling",
   },
-  {
+    {
     title: "Our Network",
     path: "/OurNetwork",
     icon: "fa-map-location-dot",
   },
-  {
-    title: "Online Payment",
-    path: "/Online-Payment",
-    icon: "fa-wallet",
+
+ {
+    title: "Pune ↔  Goa ",
+    icon: "fa-headset",
+    children: [
+      {
+        title: "Pune Goa Cab Service",
+        path: "/pune-goa-cab-service",
+      },
+      {
+        title: "Goa to Pune Cab Service",
+        path: "/goa-to-pune-cab-service",
+      },
+    ],
   },
+
+
+  // {
+  //   title: "Online Payment",
+  //   path: "/Online-Payment",
+  //   icon: "fa-wallet",
+  // },
   {
     title: "Gallery",
     path: "/gallery",

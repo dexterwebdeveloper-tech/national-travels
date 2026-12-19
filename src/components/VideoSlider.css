@@ -13,7 +13,7 @@
 /* Desktop View Only */
 @media (min-width: 992px) {
     .video-slider .slider-video {
-        height: 500px;
+        height: 675px;
         object-fit: cover;
         object-position: center;
     }

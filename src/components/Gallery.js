@@ -3,11 +3,31 @@ import { createPortal } from "react-dom";
 import "./Gallery.css";
 
 const galleryImages = [
-  // {
-  //   id: 1,
-  //   image: "/images/fleet/Swift-Dzire.jpg",
-  //   title: "Maruti Suzuki Swift Dzire",
-  // },
+  {
+    id: 1,
+    image: "/images/fleet/1.jpeg",
+    title: "",
+  },
+   {
+    id: 1,
+    image: "/images/fleet/2.jpeg",
+    title: "",
+  },
+   {
+    id: 1,
+    image: "/images/fleet/3.jpeg",
+    title: "",
+  },
+   {
+    id: 1,
+    image: "/images/fleet/4.jpeg",
+    title: "",
+  },
+   {
+    id: 1,
+    image: "/images/fleet/5.jpeg",
+    title: "",
+  },
   {
     id: 2,
     image: "/images/fleet/Maruti-Ertiga.jpg",

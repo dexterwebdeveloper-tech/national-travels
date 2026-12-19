@@ -16,15 +16,16 @@ import "./VehicleFleet.css";
 
 const vehicles = [
   {
-    id: 1,
-    name: "Toyota Innova",
-    type: "Premium MUV",
-    image: "/images/fleet/innova.jpg",
-    passengers: "7 + Driver",
+    id: 4,
+    name: "Maruti Suzuki Ertiga",
+    type: "Family MUV",
+    image: "/images/fleet/Maruti-Ertiga.jpg",
+    passengers: "6 + Driver",
     facility: "AC Cab",
     description:
-      "Enjoy spacious seating and comfortable road travel for family vacations, airport transfers, pilgrimage tours, and outstation journeys.",
+      "A comfortable and economical vehicle for family outings, weekend getaways, local cab bookings, and affordable outstation travel.",
   },
+  
   {
     id: 2,
     name: "Toyota Innova Crysta",
@@ -46,14 +47,14 @@ const vehicles = [
       "Discover modern interiors and enhanced passenger comfort for executive travel, airport transfers, interstate trips, and premium family vacations.",
   },
   {
-    id: 4,
-    name: "Maruti Suzuki Ertiga",
-    type: "Family MUV",
-    image: "/images/fleet/Maruti-Ertiga.jpg",
-    passengers: "6 + Driver",
+    id: 1,
+    name: "Toyota Innova",
+    type: "Premium MUV",
+    image: "/images/fleet/innova.jpg",
+    passengers: "7 + Driver",
     facility: "AC Cab",
     description:
-      "A comfortable and economical vehicle for family outings, weekend getaways, local cab bookings, and affordable outstation travel.",
+      "Enjoy spacious seating and comfortable road travel for family vacations, airport transfers, pilgrimage tours, and outstation journeys.",
   },
   {
     id: 5,

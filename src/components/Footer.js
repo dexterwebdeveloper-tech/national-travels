@@ -4,8 +4,132 @@ import { footerRoutes } from "./footerRoutes";
 import "./Footer.css";
 
 const categories = ["All Services", "Goa to Pune", "Pune to Goa", "Pune & Outstation", "Vehicle Rentals", "Local Pickup", "Darshan & Tours"];
-const areas = ["Pune", "Goa",  "Panjim", "Pimpri-Chinchwad", "Kalewadi", "Hinjewadi", "Kharadi", "Hadapsar", "Kothrud", "Baner", "Wakad", "Chinchwad", "Viman Nagar", "Wagholi", "Kalyani Nagar", "Mundhwa", "Pune Airport", "Aundh", "Koregaon Park", "Magarpatta", "Bavdhan", "Pimple Saudagar", "Tingre Nagar"];
-const areaPaths = {"Goa": "/pune-to-goa-cab", "Pimpri-Chinchwad": "/cab-service-in-pimpri-chinchwad", Hinjewadi: "/hinjewadi-cab-service", Kharadi: "/cab-service-in-kharadi", Wagholi: "/cab-service-in-wagholi", Mundhwa: "/cab-service-in-mundhwa", "Kalyani Nagar": "/cab-service-in-kalyani-nagar", Kothrud: "/cab-service-in-kothrud", "Pune Airport": "/pune-airport-cab", Pune: "/taxi-service-in-pune" };
+// const areas = ["Pune", "Goa",  "Panjim", "Pimpri-Chinchwad", "Kalewadi", "Hinjewadi", "Kharadi", "Hadapsar", "Kothrud", "Baner", "Wakad", "Chinchwad", "Viman Nagar", "Wagholi", "Kalyani Nagar", "Mundhwa", "Pune Airport", "Aundh", "Koregaon Park", "Magarpatta", "Bavdhan", "Pimple Saudagar", "Tingre Nagar"];
+
+// const areaPaths = {"Goa": "/pune-to-goa-cab", "Pimpri-Chinchwad": "/cab-service-in-pimpri-chinchwad", Hinjewadi: "/hinjewadi-cab-service", Kharadi: "/cab-service-in-kharadi", Wagholi: "/cab-service-in-wagholi", Mundhwa: "/cab-service-in-mundhwa", "Kalyani Nagar": "/cab-service-in-kalyani-nagar", Kothrud: "/cab-service-in-kothrud", "Pune Airport": "/pune-airport-cab", Pune: "/taxi-service-in-pune" };
+
+const areas = [
+  {
+    name: "Goa",
+    path: "/goa-to-pune-cabs",
+  },
+  {
+    name: "North Goa",
+    path: "/north-goa-to-pune-cab",
+  },
+  {
+    name: "South Goa",
+    path: "/south-goa-to-pune-cab",
+  },
+  {
+    name: "Panjim",
+    path: "/panjim-to-pune-cab",
+  },
+  {
+    name: "Calangute Beach",
+    path: "/calangute-to-pune-cab",
+  },
+  {
+    name: "Baga Beach",
+    path: "/baga-beach-to-pune-cab",
+  },
+  {
+    name: "Mapusa",
+    path: "/mapusa-to-pune-cab",
+  },
+  {
+    name: "Madgaon",
+    path: "/madgaon-to-pune-taxi",
+  },
+  {
+    name: "Goa Airport",
+    path: "/goa-airport-to-pune-cab",
+  },
+  {
+    name: "Mopa Airport",
+    path: "/mopa-airport-to-pune-cab",
+  },
+  {
+    name: "Dabolim Airport",
+    path: "/dabolim-airport-to-pune-taxi",
+  },
+  {
+    name: "Pune",
+    path: "/taxi-service-in-pune",
+  },
+  {
+    name: "Pimpri-Chinchwad",
+    path: "/cab-service-in-pimpri-chinchwad",
+  },
+  {
+    name: "Hinjewadi",
+    path: "/hinjewadi-cab-service",
+  },
+  {
+    name: "Kharadi",
+    path: "/cab-service-in-kharadi",
+  },
+  {
+    name: "Kothrud",
+    path: "/cab-service-in-kothrud",
+  },
+  {
+    name: "Wagholi",
+    path: "/cab-service-in-wagholi",
+  },
+  {
+    name: "Kalyani Nagar",
+    path: "/cab-service-in-kalyani-nagar",
+  },
+  {
+    name: "Mundhwa",
+    path: "/cab-service-in-mundhwa",
+  },
+  {
+    name: "Pune Airport",
+    path: "/pune-airport-cab",
+  },
+  {
+    name: "Pune Railway Station",
+    path: "/pune-railway-station-cab-service",
+  },
+  {
+    name: "Konkan",
+    path: "/pune-to-konkan-cab-service",
+  },
+  {
+    name: "Lonavala",
+    path: "/pune-to-lonavala-round-trip-cab",
+  },
+  {
+    name: "Mahabaleshwar",
+    path: "/pune-to-mahabaleshwar-cab",
+  },
+  {
+    name: "Kolhapur",
+    path: "/pune-to-kolhapur-cab",
+  },
+  {
+    name: "Shirdi",
+    path: "/pune-to-shirdi-cab-service",
+  },
+  {
+    name: "Alibag",
+    path: "/pune-to-alibag-cab",
+  },
+  {
+    name: "Satara",
+    path: "/pune-to-satara-cab",
+  },
+  {
+    name: "Panchgani",
+    path: "/pune-to-panchgani-cabs",
+  },
+  {
+    name: "Bhimashankar",
+    path: "/pune-to-bhimashankar-cab",
+  },
+];
 const address = "Sr. No. 68/1/1, Sai Vishnu Park, Sapt Sange Colony Road, Tapkir Nagar, Kalewadi, Pimpri-Chinchwad, Pune, Maharashtra, India - 411017";
 const mapQuery = encodeURIComponent("National Travels, " + address);
 const whatsapp = "https://wa.me/918177916099?text=" + encodeURIComponent("Hello National Travels, I would like to enquire about a cab booking.");
@@ -20,12 +144,44 @@ const Footer = () => {
   return (
     <footer className="ntf">
       <div className="container">
-        <section className="ntf-areas">
+        {/* <section className="ntf-areas">
           <div className="ntf-heading"><span>YOUR CITY · YOUR JOURNEY</span><h2>Connecting Pune <em>&amp; PCMC</em></h2><p>Convenient cab pickups for local journeys, airport transfers and outstation travel with National Travels.</p></div>
           <div className="ntf-area-list">
             {areas.map(area => areaPaths[area] ? <Link key={area} to={areaPaths[area]}><i className="fa-solid fa-location-dot" aria-hidden="true" />{area}</Link> : <a key={area} href={"https://wa.me/918177916099?text=" + encodeURIComponent(`Hello National Travels, I need a cab pickup from ${area}.`)} target="_blank" rel="noopener noreferrer"><i className="fa-solid fa-location-dot" aria-hidden="true" />{area}</a>)}
           </div>
-        </section>
+        </section> */}
+
+        <section className="ntf-areas">
+  <div className="ntf-heading">
+    <span>YOUR DESTINATION · YOUR JOURNEY</span>
+
+    <h2>
+      Connecting Goa, <em>Pune &amp; Beyond</em>
+    </h2>
+
+    <p>
+      Explore Goa beaches, popular cities, airport
+      destinations, Pune localities and outstation cab
+      services with National Travels.
+    </p>
+  </div>
+
+  <div className="ntf-area-list">
+    {areas.map((area) => (
+      <Link
+        key={area.path}
+        to={area.path}
+        title={area.name + " Cab Service"}
+      >
+        <i
+          className="fa-solid fa-location-dot"
+          aria-hidden="true"
+        />
+        {area.name}
+      </Link>
+    ))}
+  </div>
+</section>
         <section className="ntf-directory">
           <div className="ntf-directory-head"><div className="ntf-heading"><span>FIND YOUR NEXT DESTINATION</span><h2>Explore Our <em>Cab Services</em></h2><p>Discover routes, vehicle rentals and customized travel options.</p></div><div className="ntf-search"><i className="fa-solid fa-magnifying-glass" aria-hidden="true"/><input type="search" aria-label="Search cab services" placeholder="Search routes or vehicles" value={search} onChange={e => {setSearch(e.target.value);setLimit(12);}} /></div></div>
           <div className="ntf-tabs" role="group" aria-label="Filter cab services">{categories.map(item => <button type="button" key={item} aria-pressed={category === item} className={category === item ? "active" : ""} onClick={() => {setCategory(item);setLimit(12);}}>{item}</button>)}</div>
